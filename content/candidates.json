@@ -887,6 +887,40 @@
     ],
     "nextStep": "Reopen after the FCC adopts final standards and testing procedures and authorizes administrators to accept applications; then interview 15 eligible consumer IoT manufacturers and continue only if three will pay for recurring evidence, change-control or renewal work not supplied by their testing laboratory or label administrator.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-uk-cci-product-summary-validation",
+    "researchedAt": "2026-11-29T02:08:32+04:00",
+    "title": "CCI product-summary validation workspace for UK investment manufacturers",
+    "country": "United Kingdom",
+    "industry": "Investment disclosure and regulatory reporting software",
+    "status": "qualified",
+    "summary": "A managed validation workspace would help UK investment manufacturers turn product data into Consumer Composite Investment summaries, test cost, performance and risk calculations, generate human- and machine-readable outputs and preserve approval evidence for distributors.",
+    "rationale": "The opportunity qualifies because the FCA's optional Consumer Composite Investments transition has been running since 6 April 2026 and the final rules become mandatory on 8 June 2027. Manufacturers must prepare a product summary for each CCI, keep its core disclosures accurate and up to date, make machine-readable information available to distributors and review it at least every 12 months as well as after material changes. The identifiable payer is the manufacturer responsible for producing and maintaining the disclosure. The narrow wedge is product inventory, calculation validation, machine-readable output, approval workflow and distributor handoff rather than legal advice or a replacement for investment administration. A fixed-scope conversion and validation sprint can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves methodology choices and final approval with the regulated firm.",
+    "evidence": [
+      {
+        "title": "PS25/20: Supporting informed decision making: Final rules for Consumer Composite Investments",
+        "url": "https://www.fca.org.uk/publications/policy-statements/ps25-20-supporting-informed-decision-making-final-rules-consumer-composite-investments",
+        "kind": "official"
+      },
+      {
+        "title": "FCA Handbook DISC 3: Preparing the product summary",
+        "url": "https://handbook.fca.org.uk/handbook/disc3",
+        "kind": "official"
+      },
+      {
+        "title": "FCA Handbook DISC 2A: General obligations",
+        "url": "https://handbook.fca.org.uk/handbook/disc2a",
+        "kind": "official"
+      },
+      {
+        "title": "FCA Handbook DISC TP 2: Consumer composite investments transitional provisions",
+        "url": "https://handbook.fca.org.uk/handbook/disctp2",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Convert and validate sample product summaries for 15 smaller UK fund, structured-product or insurance-based investment manufacturers; continue only if three pay for a fixed-scope pilot that catches calculation, machine-readable-output or distributor-handoff failures before building a hosted workspace.",
+    "promotedInvestigationId": null
   }
 ]
 
