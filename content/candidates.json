@@ -858,6 +858,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 macOS vendors with large signed-product portfolios; require three commitments to pay for recurring code-signing evidence or rotation controls that remain useful after the February 2027 migration rather than for one-off certificate replacement.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-us-cyber-trust-mark-readiness",
+    "researchedAt": "2026-11-29T00:08:10+04:00",
+    "title": "Cyber Trust Mark readiness workspace for US consumer IoT makers",
+    "country": "United States",
+    "industry": "Consumer IoT cybersecurity certification",
+    "status": "discarded",
+    "summary": "A managed workspace would map connected-product components to U.S. Cyber Trust Mark evidence, coordinate laboratory testing and maintain application and post-market records for consumer IoT manufacturers.",
+    "rationale": "The security problem and future certification workflow are material, but the generic opportunity is premature. The FCC program remains voluntary, and its August 2026 notice says the newly selected administrators are only conditionally approved, cannot authorize the label yet, and must wait for the Commission to adopt standards and testing procedures before obtaining the required program-scope accreditation. The Lead Administrator is still responsible for recommending those additional standards and procedures. Until the FCC adopts the operative criteria and authorizes administrators to process manufacturer applications, there is no stable evidence package, retesting cadence or live filing workflow for an independent readiness product to manage. Manufacturers can prepare against NIST-aligned practices, but current evidence does not support a durable software payer for this program-specific workspace.",
+    "evidence": [
+      {
+        "title": "FCC IoT Labeling Order",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-24-26A1.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "FCC Selects New Lead Administrator for U.S. Cyber Trust Mark Program",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-420764A1.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "FCC Announces Conditionally Approved Cybersecurity Label Administrators",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-834A1.pdf",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen after the FCC adopts final standards and testing procedures and authorizes administrators to accept applications; then interview 15 eligible consumer IoT manufacturers and continue only if three will pay for recurring evidence, change-control or renewal work not supplied by their testing laboratory or label administrator.",
+    "promotedInvestigationId": null
   }
 ]
 
