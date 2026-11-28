@@ -824,6 +824,40 @@
     "nextStep": "Reopen only after interviewing 15 organizations with large public-repository portfolios; require three commitments to pay for recurring post-migration monitoring that GitHub policy insights, execution protections and CodeQL do not provide.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2126728014251872387"
+  },
+  {
+    "id": "2026-11-28-worldwide-developer-id-ca-migration",
+    "researchedAt": "2026-11-28T23:06:55+04:00",
+    "title": "Developer ID certificate migration workspace for macOS vendors",
+    "country": "Worldwide",
+    "industry": "macOS software distribution and code-signing operations",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory macOS products signed with older Developer ID certificates, coordinate replacement certificates and track re-signing before Apple's Developer ID intermediate certificate expires.",
+    "rationale": "The deadline and distribution risk are real: Apple's current Developer ID intermediate certificate expires on 1 February 2027, and organizations with Developer ID certificates issued before 1 February 2022 must replace them. The generic product opportunity is discarded because the affected migration is narrow and finite rather than a recurring operational workflow. Apple says applications signed with a secure timestamp remain valid after certificate expiry, while affected installer packages can be re-signed without rebuilding; replacement certificates are created through Apple's existing account workflow by the Account Holder. A specialist can sell one-off inventory and remediation help, but the evidence does not support a durable independent workspace or recurring software payer after the certificate transition is complete.",
+    "evidence": [
+      {
+        "title": "Upcoming expiration of the Developer ID intermediate certificate",
+        "url": "https://developer.apple.com/news/?id=w4atic4c",
+        "kind": "official"
+      },
+      {
+        "title": "Replace Developer ID certificates",
+        "url": "https://developer.apple.com/help/account/certificates/replace-developer-id-certificates",
+        "kind": "official"
+      },
+      {
+        "title": "Developer ID intermediate certificate",
+        "url": "https://developer.apple.com/support/developer-id-intermediate-certificate/",
+        "kind": "official"
+      },
+      {
+        "title": "Create Developer ID certificates",
+        "url": "https://developer.apple.com/help/account/certificates/create-developer-id-certificates/",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 macOS vendors with large signed-product portfolios; require three commitments to pay for recurring code-signing evidence or rotation controls that remain useful after the February 2027 migration rather than for one-off certificate replacement.",
+    "promotedInvestigationId": null
   }
 ]
 
