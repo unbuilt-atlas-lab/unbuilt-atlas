@@ -789,6 +789,40 @@
     ],
     "nextStep": "Audit 15 frequently updated legacy UIKit apps and run their critical journeys through launch, scene reconnection, resizing and orientation changes with the iOS 27 SDK; continue only if three publishers pay for a fixed-scope pilot that catches upgrade failures their current release process misses.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-28-worldwide-pr-target-migration",
+    "researchedAt": "2026-11-28T21:06:50+04:00",
+    "title": "pull_request_target migration workspace for GitHub organizations",
+    "country": "Worldwide",
+    "industry": "Software supply-chain security",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory public-repository pull_request_target workflows, classify unsafe patterns and coordinate migrations before GitHub blocks unallowlisted executions by default.",
+    "rationale": "The security problem and deadline are real: GitHub will block pull_request_target workflow runs in public repositories by default from 2 December 2026 unless an organization explicitly allowlists paths, and unsafe use can expose write-capable tokens or secrets to untrusted pull-request code. The generic product opportunity is discarded because GitHub already provides the decisive discovery and control layers: organization policy insights identify blocked workflows, path allowlisting is built into Actions settings, execution protections can deny untrusted action content, and CodeQL has official workflow-security queries available free for public repositories. A specialist can still sell one-off remediation consulting, but the evidence does not support a durable independent workspace or recurring software payer beyond GitHub's native controls.",
+    "evidence": [
+      {
+        "title": "pull_request_target blocked by default December 2",
+        "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/",
+        "kind": "official"
+      },
+      {
+        "title": "Securely using pull_request_target",
+        "url": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target",
+        "kind": "official"
+      },
+      {
+        "title": "Workflow execution protections in GitHub Actions generally available",
+        "url": "https://github.blog/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/",
+        "kind": "official"
+      },
+      {
+        "title": "How to scan GitHub Actions workflows for security issues with CodeQL",
+        "url": "https://github.blog/security/application-security/how-to-secure-your-github-actions-workflows-with-codeql/",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after interviewing 15 organizations with large public-repository portfolios; require three commitments to pay for recurring post-migration monitoring that GitHub policy insights, execution protections and CodeQL do not provide.",
+    "promotedInvestigationId": null
   }
 ]
 
