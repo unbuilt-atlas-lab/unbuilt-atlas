@@ -822,7 +822,8 @@
       }
     ],
     "nextStep": "Reopen only after interviewing 15 organizations with large public-repository portfolios; require three commitments to pay for recurring post-migration monitoring that GitHub policy insights, execution protections and CodeQL do not provide.",
-    "promotedInvestigationId": null
+    "promotedInvestigationId": null,
+    "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2126728014251872387"
   }
 ]
 
