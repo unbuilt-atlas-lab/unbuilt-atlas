@@ -921,6 +921,40 @@
     ],
     "nextStep": "Convert and validate sample product summaries for 15 smaller UK fund, structured-product or insurance-based investment manufacturers; continue only if three pay for a fixed-scope pilot that catches calculation, machine-readable-output or distributor-handoff failures before building a hosted workspace.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-eu-ai-post-market-incident-readiness",
+    "researchedAt": "2026-11-29T03:06:11+04:00",
+    "title": "AI post-market and incident-readiness workspace for EU high-risk system providers",
+    "country": "European Union",
+    "industry": "AI governance and compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help providers of high-risk AI systems collect post-market performance evidence, triage serious incidents, control reporting deadlines and preserve investigation and corrective-action records for national authorities.",
+    "rationale": "The opportunity qualifies because EU high-risk AI rules apply from 2 December 2027 for listed areas such as employment, education, essential services, biometrics and migration. Providers must establish a documented post-market monitoring system that continuously collects and analyses lifecycle data, while serious incidents can trigger reporting deadlines of 15 days, two days for certain widespread infringements and 10 days for a death. The identifiable payer is the provider responsible for the high-risk system. The narrow wedge is deployer-feedback intake, incident triage, deadline control, investigation preservation and corrective-action evidence rather than legal classification or a replacement for authority reporting. A tabletop exercise using synthetic incidents can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed workspace that leaves reportability and submission approval with the provider.",
+    "evidence": [
+      {
+        "title": "AI Act overview",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "kind": "official"
+      },
+      {
+        "title": "Guidelines for providers and deployers of AI high-risk systems",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems",
+        "kind": "official"
+      },
+      {
+        "title": "AI Act Article 72: Post-market monitoring by providers and post-market monitoring plan for high-risk AI systems",
+        "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-72",
+        "kind": "official"
+      },
+      {
+        "title": "AI Act Article 73: Reporting of serious incidents",
+        "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run synthetic post-market and serious-incident tabletop exercises with 15 smaller EU high-risk AI providers; continue only if three pay for a fixed-scope pilot that catches evidence, triage or deadline-control failures their current quality process misses.",
+    "promotedInvestigationId": null
   }
 ]
 
