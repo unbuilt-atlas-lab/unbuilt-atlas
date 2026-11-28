@@ -721,6 +721,40 @@
     "nextStep": "Build draft FCA registers from existing contracts for 15 smaller UK payment or e-money firms; continue only if three pay for a fixed-scope pilot that finds missing subcontractor, location or change-event data their current vendor-risk process does not retain.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2126650434538582392"
+  },
+  {
+    "id": "2026-11-28-worldwide-android-zero-tap-restore",
+    "researchedAt": "2026-11-28T18:08:11+04:00",
+    "title": "Zero-tap device-migration regression gate for Android apps",
+    "country": "Worldwide",
+    "industry": "Android developer tooling and authentication testing",
+    "status": "qualified",
+    "summary": "A CI-connected test gate would help Android app publishers validate zero-tap sign-in restoration across cloud backup, device-to-device transfer, account configurations and authentication methods before Google Play releases.",
+    "rationale": "The opportunity qualifies because Google Play will require apps that support sign-in to restore a user's signed-in state automatically during Android device transfers from April 2027, with reduced publishing capabilities and visibility for apps that do not meet the standard. The official implementation has meaningful edge cases: cloud backup depends on account, backup and screen-lock settings; apps must fall back to device-to-device transfer when encrypted cloud backup is unavailable; only one account can be restored per app; managed profiles may block transfer; and some device categories are unsupported. The identifiable payer is an Android app publisher responsible for recurring Play releases. The narrow wedge is deterministic cloud and device-to-device regression, fallback-path checks and versioned release evidence rather than another identity provider. Google documents emulator, command-line and JUnit testing paths, so a staging audit can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed CI service using test accounts and non-production credentials.",
+    "evidence": [
+      {
+        "title": "Elevating app quality: Reducing memory usage and improving device migration",
+        "url": "https://developer.android.com/blog/posts/elevating-app-quality-reducing-memory-usage-and-improving-device-migration",
+        "kind": "official"
+      },
+      {
+        "title": "Play Console technical quality requirements",
+        "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en",
+        "kind": "official"
+      },
+      {
+        "title": "About Restore Credentials",
+        "url": "https://developer.android.com/identity/sign-in/restore-credentials",
+        "kind": "official"
+      },
+      {
+        "title": "Test Restore Credentials",
+        "url": "https://developer.android.com/identity/sign-in/test-restore-credentials",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run cloud and device-to-device restore tests for 15 frequently updated Android apps with sign-in; continue only if three publishers pay for a fixed-scope pilot that catches migration or fallback failures their current release process misses.",
+    "promotedInvestigationId": null
   }
 ]
 
