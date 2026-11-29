@@ -1232,6 +1232,35 @@
     ],
     "nextStep": "Audit multiseat settings and run scripted sandbox purchase, invitation, assignment, seat-change and revocation scenarios for 15 subscription apps; continue only if three publishers pay for a fixed-scope pilot that catches entitlement failures their current StoreKit tests miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-eu-vop-conformance",
+    "researchedAt": "2026-11-29T20:11:32+04:00",
+    "title": "Verification-of-payee conformance gate for non-euro EU payment providers",
+    "country": "European Union",
+    "industry": "Payment fraud prevention and compliance testing",
+    "status": "qualified",
+    "summary": "A managed conformance gate would help banks and non-bank payment providers in non-euro EU markets exercise verification-of-payee requests, matching outcomes, timeouts and payer warnings across payment channels before the July 2027 deadline.",
+    "rationale": "The opportunity qualifies because payment service providers in non-euro EU Member States must offer verification of payee for standard and instant euro credit transfers by 9 July 2027. The EPC's currency-independent scheme version 1.2 takes effect on 16 May 2027 and requires operational handling of match, close-match, no-match and unavailable outcomes with a maximum five-second response cycle, while version 2.0 is already scheduled for 28 November 2027. The identifiable payer is the payment provider responsible for compliant customer channels and inter-PSP reachability. The narrow wedge is independent synthetic conformance, latency and customer-warning regression across web, mobile, branch, file and API journeys rather than another routing service or payment network. A fixed test pack against staging endpoints can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service using synthetic accounts and no live funds.",
+    "evidence": [
+      {
+        "title": "Instant Payments Regulation",
+        "url": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.pl.html",
+        "kind": "official"
+      },
+      {
+        "title": "Verification Of Payee Scheme Rulebook version 1.2",
+        "url": "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-11/EPC218-23%20v1.2%20Verification%20Of%20Payee%20Scheme%20Rulebook%20.pdf",
+        "kind": "standard"
+      },
+      {
+        "title": "Verification Of Payee Scheme Rulebook version 2.0",
+        "url": "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-11/EPC218-23%20v2.0%20Verification%20Of%20Payee%20Scheme%20Rulebook.pdf",
+        "kind": "standard"
+      }
+    ],
+    "nextStep": "Run a synthetic verification-of-payee test pack across staging channels for 15 payment providers in non-euro EU markets; continue only if three pay for a fixed-scope pilot that catches matching, timeout or customer-warning failures their current certification process misses.",
+    "promotedInvestigationId": null
   }
 ]
 
