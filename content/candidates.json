@@ -1106,6 +1106,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with large Google Cloud estates; require three commitments to pay for recurring post-migration controls that remain useful after July 2027 rather than for one-off inventory and conversion work.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-vscode-agent-harness-migration",
+    "researchedAt": "2026-11-29T13:07:21+04:00",
+    "title": "VS Code agent-harness migration workspace for enterprise Copilot teams",
+    "country": "Worldwide",
+    "industry": "AI developer tooling and enterprise migration services",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory VS Code Local agent-harness usage, compare settings and extensions, coordinate migration to the Copilot harness and preserve rollout evidence before the Local harness is retired.",
+    "rationale": "The migration need is real: GitHub and VS Code say the Local agent harness will be removed in February 2027, affecting users and organizations that still depend on its settings, permissions, extensions and remote-environment behavior. The generic product opportunity is discarded because the migration is finite and the replacement product already supplies the decisive workflow. VS Code provides an in-product migration command, a preview of mapped and unsupported settings, diagnostics, troubleshooting, a settings-comparison reference and a step-by-step checklist covering models, MCP servers, hooks, skills, permissions and remote environments. Organizations can also control migration timing through existing enterprise settings. A specialist can sell one-off help for unusually customized estates, but the evidence does not support a durable independent workspace or recurring software payer after the February 2027 transition.",
+    "evidence": [
+      {
+        "title": "VS Code retires the Local harness in February 2027",
+        "url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027/",
+        "kind": "official"
+      },
+      {
+        "title": "Visual Studio Code 1.146",
+        "url": "https://code.visualstudio.com/updates/v1_146",
+        "kind": "official"
+      },
+      {
+        "title": "Move from the Local to the Copilot harness",
+        "url": "https://code.visualstudio.com/docs/agents/run/move-to-copilot",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with heavily customized Local-harness deployments; require three commitments to pay for recurring post-migration governance or regression controls that remain useful after February 2027 rather than for one-off conversion work.",
+    "promotedInvestigationId": null
   }
 ]
 
