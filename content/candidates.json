@@ -1291,6 +1291,35 @@
     ],
     "nextStep": "Audit disclosure and marking behavior across the release paths of 15 EU-facing generative AI products; continue only if three providers or professional deployers pay for a fixed-scope pilot that catches modality, persistence or user-notice failures their current reviews miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-macos-permission-regression",
+    "researchedAt": "2026-11-29T23:07:29+04:00",
+    "title": "Granular-permission regression gate for high-access macOS apps",
+    "country": "Worldwide",
+    "industry": "macOS developer tooling and privacy testing",
+    "status": "qualified",
+    "summary": "A CI-connected test gate would help backup, security, indexing, automation and assistive-app publishers exercise onboarding and critical workflows across full, folder-limited, app-limited, ask-every-time and revoked permission states in macOS 27.3.",
+    "rationale": "The opportunity qualifies because macOS 27.3 introduces more granular Full Disk Access and System & App Protection Override choices, including specific folders or apps and ask-every-time behavior. Apple explicitly tells developers to adjust onboarding and ensure their apps work gracefully with limited access, while its user guidance identifies backup, disk-cleaning, indexing and security apps among the affected categories. The identifiable payer is a macOS publisher whose core workflows depend on protected data or control of other apps. The narrow wedge is deterministic permission-state regression, onboarding verification and versioned release evidence rather than another endpoint-security or device-management product. A scripted beta test matrix with synthetic files and apps can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed CI service using test Macs and non-production data.",
+    "evidence": [
+      {
+        "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
+        "url": "https://developer.apple.com/news/?id=oqng0zjk",
+        "kind": "official"
+      },
+      {
+        "title": "If an app asks for Full Disk Access or System & App Protection Override on your Mac",
+        "url": "https://support.apple.com/en-us/149699",
+        "kind": "official"
+      },
+      {
+        "title": "Updates to Full Disk Access in macOS",
+        "url": "https://developer.apple.com/news/?id=p6zjojqw",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run the macOS 27.3 permission-state matrix against 15 high-access apps; continue only if three publishers pay for a fixed-scope pilot that catches onboarding or limited-access failures their current release tests miss.",
+    "promotedInvestigationId": null
   }
 ]
 
