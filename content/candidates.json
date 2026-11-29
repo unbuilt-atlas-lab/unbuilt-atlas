@@ -1024,6 +1024,30 @@
     ],
     "nextStep": "Audit EIP-7702 signing policy, delegate allowlists and on-chain account code for 15 exchanges, custodians or wallet operators; continue only if three pay for a fixed-scope pilot that finds authorization or revocation gaps their current controls miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-uk-icts-data-reconciliation",
+    "researchedAt": "2026-11-29T08:08:23+04:00",
+    "title": "ICTS transaction-data reconciliation workspace for UK multinationals",
+    "country": "United Kingdom",
+    "industry": "International tax compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help UK multinational tax teams map cross-border related-party records into HMRC's International Controlled Transactions Schedule, apply thresholds and aggregation rules, reconcile values to the corporation-tax return and preserve review evidence before electronic filing.",
+    "rationale": "The opportunity qualifies because the 2026 regulations create an annual International Controlled Transactions Schedule for in-scope multinationals, and HMRC says the standardised digital dataset adds a factual annual filing to existing narrative transfer-pricing documentation. The final notice sets transaction thresholds, detailed aggregation rules, currency and accounting-treatment requirements, electronic submission and a relevant date of 1 September 2028. HMRC estimates about 75,000 businesses are within the wider affected population and identifies both one-off systems implementation and continuing data-gathering costs. The identifiable payer is the UK multinational tax function responsible for the return. The narrow wedge is source-ledger mapping, threshold and aggregation testing, reconciliation to tax-return positions, exception review and evidence preservation rather than tax advice or a replacement for HMRC's filing service. A manual data-readiness sprint can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves tax judgments and submission approval with the business and its advisers.",
+    "evidence": [
+      {
+        "title": "International Controlled Transactions Schedule Notice November 2026",
+        "url": "https://assets.publishing.service.gov.uk/media/6b085d1a091d49d03c56c134/International_Controlled_Transactions_Schedule_Notice_November_2026.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Explanatory Memorandum to the International Controlled Transaction Reporting Regulations 2026",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1156/pdfs/uksiem_20261156_en_001.pdf",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run manual ICTS data-readiness sprints with 15 UK multinationals, mapping one period's related-party records to the final notice and reconciling them to the tax return; continue only if three pay for a fixed-scope pilot that finds threshold, aggregation or reconciliation gaps before building software.",
+    "promotedInvestigationId": null
   }
 ]
 
