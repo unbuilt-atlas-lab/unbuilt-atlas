@@ -1169,6 +1169,35 @@
     ],
     "nextStep": "Audit Play memory metrics and run scripted critical journeys for 15 frequently updated Android apps across low-, mid- and high-RAM devices; continue only if three publishers pay for a fixed-scope pilot that catches threshold or dependency regressions their current release process misses.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-brazil-app-rating-exception",
+    "researchedAt": "2026-11-29T16:07:58+04:00",
+    "title": "Brazil App Store age-rating exception service for family-location apps",
+    "country": "Brazil",
+    "industry": "Mobile app distribution compliance",
+    "status": "discarded",
+    "summary": "A managed service would help family-safety and location-sharing app publishers complete Apple's revised age-rating questionnaire and seek a lower official Brazilian rating when the default A16 assignment overstates the app's content.",
+    "rationale": "The deadline and distribution issue are real: Apple says publishers must answer new age-rating questions by 31 January 2027 to keep submitting updates, and apps with shared location receive A16 in Brazil unless an official local rating is provided. The generic opportunity is discarded because the decisive workflows are already native and accessible. App Store Connect calculates the regional rating from the publisher's answers and accepts a verified official rating, while Brazil's Ministry of Justice lets foreign applicants request classification directly without a gov.br account, charges no fee and says digital games and apps can self-rate through IARC in minutes. A specialist may sell occasional filing help, but the evidence does not support a durable independent workspace or recurring software payer beyond a one-off questionnaire or exception request.",
+    "evidence": [
+      {
+        "title": "Upcoming: New age rating content descriptors in App Store Connect",
+        "url": "https://developer.apple.com/news/?id=yxkh08us",
+        "kind": "official"
+      },
+      {
+        "title": "Age ratings values and definitions",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions/",
+        "kind": "official"
+      },
+      {
+        "title": "Jogos e Apps",
+        "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1/paginas-classificacao-indicativa/jogos-e-apps",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after interviewing 15 family-location app publishers that believe A16 materially harms Brazilian distribution; require three commitments to pay for recurring portfolio monitoring or reclassification work that Apple and the free Ministry/IARC process do not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
