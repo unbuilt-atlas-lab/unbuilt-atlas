@@ -1077,6 +1077,35 @@
     ],
     "nextStep": "Audit payment-page scripts and one release cycle for 15 e-commerce merchants; continue only if three pay for a fixed-scope pilot that finds unauthorized, ownerless or unexplained script changes their current PCI process does not reliably catch.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-konlet-migration-workspace",
+    "researchedAt": "2026-11-29T11:05:00+04:00",
+    "title": "Konlet migration workspace for Google Cloud container workloads",
+    "country": "Worldwide",
+    "industry": "Cloud infrastructure migration software",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory Google Compute Engine workloads that still use the deprecated container startup agent, map each deployment to a replacement and track migration and cutover evidence before support ends.",
+    "rationale": "The migration need is real: workflows that create or update VMs through the container startup agent stopped working on 31 July 2026, and Google will end support for remaining workloads on 31 July 2027. The generic product opportunity is discarded because this is a finite vendor migration with unusually complete native guidance and controls. Google provides the exact metadata query to identify affected instances, replacement paths spanning startup scripts, cloud-init, Cloud Run, Batch and GKE, detailed configuration mappings and test steps, plus an organization-policy constraint with dry-run monitoring to stop new deprecated deployments. A specialist can sell one-off migration help for complex estates, but the evidence does not support a durable independent workspace or recurring software payer after the fleet is converted.",
+    "evidence": [
+      {
+        "title": "Prepare for the shutdown of the container startup agent",
+        "url": "https://docs.cloud.google.com/compute/docs/containers/prepare-for-container-agent-shutdown",
+        "kind": "official"
+      },
+      {
+        "title": "Migrate containers that were deployed on VMs during VM creation",
+        "url": "https://docs.cloud.google.com/compute/docs/containers/migrate-containers",
+        "kind": "official"
+      },
+      {
+        "title": "Prevent creation of VMs that use the container metadata",
+        "url": "https://docs.cloud.google.com/compute/docs/containers/prevent-konlet-vms",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with large Google Cloud estates; require three commitments to pay for recurring post-migration controls that remain useful after July 2027 rather than for one-off inventory and conversion work.",
+    "promotedInvestigationId": null
   }
 ]
 
