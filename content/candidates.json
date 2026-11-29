@@ -1320,6 +1320,40 @@
     ],
     "nextStep": "Run the macOS 27.3 permission-state matrix against 15 high-access apps; continue only if three publishers pay for a fixed-scope pilot that catches onboarding or limited-access failures their current release tests miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-30-worldwide-siri-ai-intent-regression",
+    "researchedAt": "2026-11-30T00:07:21+04:00",
+    "title": "Siri AI intent regression gate for Apple app publishers",
+    "country": "Worldwide",
+    "industry": "Apple platform AI developer tooling",
+    "status": "qualified",
+    "summary": "A CI-connected test gate would help Apple app publishers exercise App Intents across natural-language variations, languages, device context and competing apps before Siri AI-enabled releases.",
+    "rationale": "The opportunity qualifies because Apple has opened Siri AI integration to all developers and expects compatible apps to ship through the App Store in spring 2027. Apple says App Intents connect app actions and content to system experiences, while its official testing frameworks cover parameter resolution, semantic searches and full Siri conversations; Siri Evaluations specifically require developers to test multiple prompt formulations, languages, app competition and real-device context. The identifiable payer is an Apple app publisher whose user journeys depend on Siri selecting and executing the correct intent. The narrow wedge is versioned multilingual scenario orchestration, dependency and intent-schema regression, real-device runs and release evidence rather than another assistant or app-intent framework. A fixed evaluation pack against a staging build can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed CI service using fictional test data and customer-controlled devices.",
+    "evidence": [
+      {
+        "title": "Siri AI is now open to all developers",
+        "url": "https://developer.apple.com/news/?id=gdk2umrf",
+        "kind": "official"
+      },
+      {
+        "title": "App Intents Testing",
+        "url": "https://developer.apple.com/documentation/AppIntentsTesting",
+        "kind": "official"
+      },
+      {
+        "title": "Verifying your App Intents implementation",
+        "url": "https://developer.apple.com/documentation/appintents/verifying-your-app-intents-implementation",
+        "kind": "official"
+      },
+      {
+        "title": "Evaluating your app's integration with Siri",
+        "url": "https://developer.apple.com/documentation/SiriEvaluations/evaluating-your-apps-integration-with-siri",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Build multilingual Siri evaluation packs for 15 Apple apps with App Intents; continue only if three publishers pay for a fixed-scope pilot that catches routing, parameter-resolution or context regressions their current release tests miss.",
+    "promotedInvestigationId": null
   }
 ]
 
