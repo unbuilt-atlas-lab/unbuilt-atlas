@@ -1355,6 +1355,40 @@
     "nextStep": "Build multilingual Siri evaluation packs for 15 Apple apps with App Intents; continue only if three publishers pay for a fixed-scope pilot that catches routing, parameter-resolution or context regressions their current release tests miss.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127133369507234035"
+  },
+  {
+    "id": "2026-11-30-uk-bik-data-reconciliation",
+    "researchedAt": "2026-11-30T02:08:01+04:00",
+    "title": "Benefits-in-kind data reconciliation workspace for UK employers",
+    "country": "United Kingdom",
+    "industry": "Payroll compliance and employee-benefits software",
+    "status": "qualified",
+    "summary": "A managed workspace would help employers and payroll bureaus collect company-car, fuel and medical-insurance data from HR and benefit providers, reconcile changes to payroll records, test real-time reporting scenarios and preserve review evidence before each Full Payment Submission.",
+    "rationale": "The opportunity qualifies because UK employers must report company cars, fuel, vans and medical insurance through payroll from 6 April 2027, deducting Income Tax and Class 1A National Insurance in real time. HMRC calls the change a significant data and operating-model shift for fleet, medical, voucher, mobility and other benefit providers, while its guidance separately covers corrections, adjustments and exceptional payrolling scenarios. The identifiable payer is the employer or payroll bureau responsible for accurate Full Payment Submissions. The narrow wedge is earlier provider-data handoff, employee-level reconciliation, exception review and scenario evidence rather than another payroll engine or tax-advice product. A manual parallel-payroll exercise can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed workspace that leaves calculations and filing approval with the employer and its payroll provider.",
+    "evidence": [
+      {
+        "title": "Prepare for mandatory payrolling of benefits in kind",
+        "url": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+        "kind": "official"
+      },
+      {
+        "title": "Third party benefit providers",
+        "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/-third-party-benefit-providers",
+        "kind": "official"
+      },
+      {
+        "title": "Common payrolling scenarios",
+        "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/common-payrolling-scenarios",
+        "kind": "official"
+      },
+      {
+        "title": "Corrections and adjustments",
+        "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/corrections-and-adjustments",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run parallel-payroll exercises with 15 UK employers or payroll bureaus using real but redacted car, fuel, van and medical-benefit changes; continue only if three pay for a fixed-scope pilot that finds provider-handoff, reconciliation or exception failures their current payroll process misses.",
+    "promotedInvestigationId": null
   }
 ]
 
