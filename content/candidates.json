@@ -956,6 +956,40 @@
     "nextStep": "Run synthetic post-market and serious-incident tabletop exercises with 15 smaller EU high-risk AI providers; continue only if three pay for a fixed-scope pilot that catches evidence, triage or deadline-control failures their current quality process misses.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2126817864409842105"
+  },
+  {
+    "id": "2026-11-29-us-medical-device-sbom-operations",
+    "researchedAt": "2026-11-29T05:06:52+04:00",
+    "title": "SBOM vulnerability-operations workspace for US medical-device makers",
+    "country": "United States",
+    "industry": "Medical-device cybersecurity compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help manufacturers of connected medical devices normalize software bills of materials, link components to device versions, triage newly disclosed vulnerabilities and preserve premarket and postmarket review evidence.",
+    "rationale": "The opportunity qualifies because US law requires manufacturers of cyber devices to maintain processes for monitoring, identifying and addressing postmarket vulnerabilities, disclose a vulnerability-management plan and provide a software bill of materials in premarket submissions. FDA's 2026 guidance expects machine-readable SBOMs with defined component fields and treats them as part of ongoing risk management, while FDA-commissioned MITRE research documents normalization problems caused by inconsistent formats, optional fields and missing identifiers that weaken vulnerability matching. The identifiable payer is the connected-device manufacturer responsible for the submission and lifecycle controls. The narrow wedge is component normalization, device-version lineage, vulnerability-to-product matching, review routing and evidence preservation rather than another vulnerability scanner or regulatory filing portal. A read-only audit of existing SBOMs and vulnerability records can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves safety decisions and submissions with the manufacturer.",
+    "evidence": [
+      {
+        "title": "Cybersecurity Resources for Medical Device Manufacturers",
+        "url": "https://www.fda.gov/medical-devices/medical-device-cybersecurity/cybersecurity-resources-medical-device-manufacturers-guidance-resources-and-faqs",
+        "kind": "official"
+      },
+      {
+        "title": "Cybersecurity in Medical Devices: Quality Management System Considerations and Content of Premarket Submissions",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket",
+        "kind": "official"
+      },
+      {
+        "title": "Considerations for Managing the Challenges of Software Bill of Materials Data Normalization",
+        "url": "https://www.fda.gov/media/187224/download?attachment=",
+        "kind": "primary-research"
+      },
+      {
+        "title": "21 U.S.C. 360n-2: Ensuring Cybersecurity of Devices",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/html/USCODE-2023-title21-chap9-subchapV-partA-sec360n-2.htm",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit SBOM and vulnerability workflows across 15 smaller connected-device manufacturers; continue only if three pay for a fixed-scope pilot that finds normalization, version-lineage or vulnerability-matching gaps their current quality systems miss.",
+    "promotedInvestigationId": null
   }
 ]
 
