@@ -1260,7 +1260,8 @@
       }
     ],
     "nextStep": "Run a synthetic verification-of-payee test pack across staging channels for 15 payment providers in non-euro EU markets; continue only if three pay for a fixed-scope pilot that catches matching, timeout or customer-warning failures their current certification process misses.",
-    "promotedInvestigationId": null
+    "promotedInvestigationId": null,
+    "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127074423496962380"
   }
 ]
 
