@@ -1353,7 +1353,8 @@
       }
     ],
     "nextStep": "Build multilingual Siri evaluation packs for 15 Apple apps with App Intents; continue only if three publishers pay for a fixed-scope pilot that catches routing, parameter-resolution or context regressions their current release tests miss.",
-    "promotedInvestigationId": null
+    "promotedInvestigationId": null,
+    "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127133369507234035"
   }
 ]
 
