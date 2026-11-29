@@ -1198,6 +1198,40 @@
     ],
     "nextStep": "Reopen only after interviewing 15 family-location app publishers that believe A16 materially harms Brazilian distribution; require three commitments to pay for recurring portfolio monitoring or reclassification work that Apple and the free Ministry/IARC process do not already provide.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-apple-multiseat-entitlement-regression",
+    "researchedAt": "2026-11-29T18:08:27+04:00",
+    "title": "Multiseat entitlement regression gate for Apple subscription apps",
+    "country": "Worldwide",
+    "industry": "Apple platform subscription developer tooling",
+    "status": "qualified",
+    "summary": "A CI-connected test gate would help subscription app publishers exercise group and organizational seat purchases, invitation models, entitlement changes and revocations across StoreKit clients and servers before releases.",
+    "rationale": "The opportunity qualifies because Apple has launched volume subscription purchasing for businesses and schools, is rolling out group purchases to App Store customers, and enables multiseat purchasing by default for many auto-renewable subscriptions. The implementation creates recurring entitlement risk: publishers must support purchased and assigned ownership, Apple-hosted and developer-hosted invitations, seat additions and removals, revocations, Family Sharing interactions, older operating-system behavior and server notifications; changing invitation settings also leaves existing groups on their original model. The identifiable payer is an app publisher responsible for subscription access and recurring releases. The narrow wedge is deterministic sandbox lifecycle regression and server/client evidence rather than another billing platform. A read-only configuration audit plus scripted sandbox scenarios can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed CI service using test accounts and non-production data.",
+    "evidence": [
+      {
+        "title": "Offer your subscriptions to businesses and schools",
+        "url": "https://developer.apple.com/news/?id=yfo21auu",
+        "kind": "official"
+      },
+      {
+        "title": "Supporting multiseat purchases in your app",
+        "url": "https://developer.apple.com/documentation/storekit/supporting-multiseat-purchases-in-your-app",
+        "kind": "official"
+      },
+      {
+        "title": "Manage purchase options for an auto-renewable subscription",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-purchase-options-for-auto-renewable-subscriptions/",
+        "kind": "official"
+      },
+      {
+        "title": "Offer subscriptions to groups and organizations",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/391/",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit multiseat settings and run scripted sandbox purchase, invitation, assignment, seat-change and revocation scenarios for 15 subscription apps; continue only if three publishers pay for a fixed-scope pilot that catches entitlement failures their current StoreKit tests miss.",
+    "promotedInvestigationId": null
   }
 ]
 
