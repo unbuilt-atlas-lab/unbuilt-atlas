@@ -1388,7 +1388,8 @@
       }
     ],
     "nextStep": "Run parallel-payroll exercises with 15 UK employers or payroll bureaus using real but redacted car, fuel, van and medical-benefit changes; continue only if three pay for a fixed-scope pilot that finds provider-handoff, reconciliation or exception failures their current payroll process misses.",
-    "promotedInvestigationId": null
+    "promotedInvestigationId": null,
+    "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127164431532798026"
   }
 ]
 
