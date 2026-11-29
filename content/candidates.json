@@ -1135,6 +1135,40 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with heavily customized Local-harness deployments; require three commitments to pay for recurring post-migration governance or regression controls that remain useful after February 2027 rather than for one-off conversion work.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-android-memory-release-gate",
+    "researchedAt": "2026-11-29T15:07:11+04:00",
+    "title": "Memory-threshold release gate for Android app publishers",
+    "country": "Worldwide",
+    "industry": "Android developer tooling and app performance",
+    "status": "qualified",
+    "summary": "A CI-connected release gate would help Android app publishers test critical foreground and background journeys against Google Play memory thresholds, compare results across RAM tiers and preserve staged-rollout evidence before publishing updates.",
+    "rationale": "The opportunity qualifies because Google Play will require apps to keep memory use within device-specific limits from 1 February 2027; apps above the thresholds can receive reduced publishing capabilities and store visibility. Google defines separate device limits and foreground, background and cached-process thresholds, while its developer guidance says effective testing should combine lab and field measurements across representative user journeys and device configurations. The identifiable payer is an Android app publisher responsible for recurring Play releases. The narrow wedge is app-specific scripted memory regression, RAM-tier comparison, dependency-change attribution and staged-rollout evidence rather than another profiler or monitoring dashboard. Android exposes Memory Advice and Play Developer Reporting APIs for implementation, but the publisher still has to turn measurements into repeatable release decisions. A read-only field-data review plus one scripted staging test can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed CI service using test builds and non-production accounts.",
+    "evidence": [
+      {
+        "title": "Play Console technical quality requirements",
+        "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en",
+        "kind": "official"
+      },
+      {
+        "title": "Set app memory budgets",
+        "url": "https://developer.android.com/topic/performance/memory/app-memory-budgets",
+        "kind": "official"
+      },
+      {
+        "title": "Memory metrics overview",
+        "url": "https://developer.android.com/topic/performance/memory/metrics",
+        "kind": "official"
+      },
+      {
+        "title": "Google Play Developer Reporting API reference",
+        "url": "https://developers.google.com/play/developer/reporting/reference/rest",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit Play memory metrics and run scripted critical journeys for 15 frequently updated Android apps across low-, mid- and high-RAM devices; continue only if three publishers pay for a fixed-scope pilot that catches threshold or dependency regressions their current release process misses.",
+    "promotedInvestigationId": null
   }
 ]
 
