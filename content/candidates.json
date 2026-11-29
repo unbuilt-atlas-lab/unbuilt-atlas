@@ -990,6 +990,40 @@
     ],
     "nextStep": "Audit SBOM and vulnerability workflows across 15 smaller connected-device manufacturers; continue only if three pay for a fixed-scope pilot that finds normalization, version-lineage or vulnerability-matching gaps their current quality systems miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-eip7702-wallet-controls",
+    "researchedAt": "2026-11-29T07:09:55+04:00",
+    "title": "EIP-7702 authorization controls for crypto wallet operators",
+    "country": "Worldwide",
+    "industry": "Crypto wallet security and transaction controls",
+    "status": "qualified",
+    "summary": "A vendor-neutral control workspace would help exchanges, custodians and wallet teams approve EIP-7702 delegate contracts, inspect authorization scope, monitor unexpected account code and rehearse revocation before production signing changes.",
+    "rationale": "The opportunity qualifies because EIP-7702 lets externally owned accounts delegate execution to code, and the specification warns that a poorly implemented delegate can give a malicious actor near-complete control of the signer’s account. Ethereum guidance expects wallets to whitelist delegation contracts, while the Security Alliance documents phishing, cross-chain replay and revocation risks. A November 2026 US Department of Justice complaint alleges that attackers used an EIP-7702 injection to take control of Binance hot wallets, showing that this is an operational signing-control problem rather than a theoretical smart-contract issue. The identifiable payer is the exchange, custodian or wallet operator responsible for production keys and transaction policy. The narrow wedge is approved-delegate inventory, authorization decoding, chain-scope checks, code monitoring and revocation drills rather than custody, transaction execution or another wallet. A read-only policy audit and isolated tabletop can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product using test accounts and public chain data.",
+    "evidence": [
+      {
+        "title": "EIP-7702: Set Code for EOAs",
+        "url": "https://eips.ethereum.org/EIPS/eip-7702",
+        "kind": "standard"
+      },
+      {
+        "title": "Pectra EIP-7702 guidelines",
+        "url": "https://ethereum.org/roadmap/pectra/7702/",
+        "kind": "official"
+      },
+      {
+        "title": "Verifying EIP-7702 Transactions",
+        "url": "https://frameworks.securityalliance.org/wallet-security/signing-and-verification/verifying-7702/",
+        "kind": "standard"
+      },
+      {
+        "title": "Civil forfeiture complaint concerning EIP-7702 exploitation of Binance hot wallets",
+        "url": "https://www.justice.gov/usao-dc/media/1473936/dl?inline=",
+        "kind": "filing"
+      }
+    ],
+    "nextStep": "Audit EIP-7702 signing policy, delegate allowlists and on-chain account code for 15 exchanges, custodians or wallet operators; continue only if three pay for a fixed-scope pilot that finds authorization or revocation gaps their current controls miss.",
+    "promotedInvestigationId": null
   }
 ]
 
