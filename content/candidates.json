@@ -1048,6 +1048,35 @@
     ],
     "nextStep": "Run manual ICTS data-readiness sprints with 15 UK multinationals, mapping one period's related-party records to the final notice and reconciling them to the tax return; continue only if three pay for a fixed-scope pilot that finds threshold, aggregation or reconciliation gaps before building software.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-11-29-worldwide-payment-page-script-governance",
+    "researchedAt": "2026-11-29T10:05:00+04:00",
+    "title": "Payment-page script governance workspace for e-commerce merchants",
+    "country": "Worldwide",
+    "industry": "Payment security and e-commerce compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help e-commerce merchants inventory scripts that affect payment pages, document business and technical authorization, check integrity, monitor changes and preserve PCI DSS review evidence across releases.",
+    "rationale": "The opportunity qualifies because PCI DSS v4.0.1 requirements for payment-page script management and tamper detection became effective on 31 March 2025, and the PCI Security Standards Council says the controls focus on ensuring scripts are authorized, checked for integrity and monitored for tampering. The requirements apply even when a merchant outsources the payment form if its own webpage can affect the security of the transaction, creating recurring work across tags, consent tools, analytics, customer-support widgets and deployment changes. The identifiable payer is the e-commerce merchant or payment service provider responsible for PCI validation. The narrow wedge is continuous script inventory, owner and purpose evidence, change approval, integrity-policy regression and assessor-ready records rather than another checkout, scanner or legal-advice product. A read-only payment-page audit and one release-cycle shadow review can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service that makes no compliance certification claim.",
+    "evidence": [
+      {
+        "title": "FAQ 1588: SAQ A merchant eligibility and protection against script attacks",
+        "url": "https://www.pcisecuritystandards.org/faqs/1588/",
+        "kind": "official"
+      },
+      {
+        "title": "Payment Page Security and Preventing E-Skimming",
+        "url": "https://blog.pcisecuritystandards.org/new-information-supplement-payment-page-security-and-preventing-e-skimming",
+        "kind": "official"
+      },
+      {
+        "title": "Important Updates Announced for Merchants Validating to Self-Assessment Questionnaire A",
+        "url": "https://blog.pcisecuritystandards.org/important-updates-announced-for-merchants-validating-to-self-assessment-questionnaire-a",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit payment-page scripts and one release cycle for 15 e-commerce merchants; continue only if three pay for a fixed-scope pilot that finds unauthorized, ownerless or unexplained script changes their current PCI process does not reliably catch.",
+    "promotedInvestigationId": null
   }
 ]
 
