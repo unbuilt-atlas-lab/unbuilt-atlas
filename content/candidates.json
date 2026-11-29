@@ -1262,6 +1262,35 @@
     "nextStep": "Run a synthetic verification-of-payee test pack across staging channels for 15 payment providers in non-euro EU markets; continue only if three pay for a fixed-scope pilot that catches matching, timeout or customer-warning failures their current certification process misses.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127074423496962380"
+  },
+  {
+    "id": "2026-11-29-eu-ai-transparency-release-gate",
+    "researchedAt": "2026-11-29T21:09:21+04:00",
+    "title": "AI transparency release gate for EU-facing generative products",
+    "country": "European Union",
+    "industry": "AI governance and product compliance testing",
+    "status": "qualified",
+    "summary": "A managed release gate would help providers and deployers of generative AI products test user disclosures, machine-readable content marking and visible labels across product surfaces and output formats before releases reach EU users.",
+    "rationale": "The opportunity qualifies because Article 50 transparency obligations have applied since 2 August 2026 and can cover providers outside the EU when their system outputs are used in the EU. Providers of directly interactive systems must notify people from the start of the first interaction and generative systems must use effective, reliable, robust and interoperable machine-readable marks; deployers face separate visible-disclosure duties for deepfakes and certain public-interest text. The identifiable payer is the AI product provider or professional deployer responsible for the affected experience. The narrow wedge is deterministic pre-release testing across modalities, interfaces, marking persistence and disclosure states with versioned evidence rather than legal advice or another generation model. A fixed-scope audit using synthetic outputs can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service that leaves scope decisions and final compliance approval with the customer.",
+    "evidence": [
+      {
+        "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+        "kind": "official"
+      },
+      {
+        "title": "Transparency obligations under Article 50 of the AI Act",
+        "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+        "kind": "official"
+      },
+      {
+        "title": "Code of Practice on Transparency of AI-generated Content",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit disclosure and marking behavior across the release paths of 15 EU-facing generative AI products; continue only if three providers or professional deployers pay for a fixed-scope pilot that catches modality, persistence or user-notice failures their current reviews miss.",
+    "promotedInvestigationId": null
   }
 ]
 
