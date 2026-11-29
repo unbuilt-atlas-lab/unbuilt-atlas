@@ -1390,6 +1390,35 @@
     "nextStep": "Run parallel-payroll exercises with 15 UK employers or payroll bureaus using real but redacted car, fuel, van and medical-benefit changes; continue only if three pay for a fixed-scope pilot that finds provider-handoff, reconciliation or exception failures their current payroll process misses.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127164431532798026"
+  },
+  {
+    "id": "2026-11-30-us-privacy-risk-assessment-operations",
+    "researchedAt": "2026-11-30T03:07:21+04:00",
+    "title": "Privacy risk-assessment operations workspace for California businesses",
+    "country": "United States",
+    "industry": "Privacy compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help CCPA-covered businesses inventory processing that triggers California risk assessments, assemble required facts, route stakeholder review, track material changes and prepare the annual submission package.",
+    "rationale": "The opportunity qualifies because California's risk-assessment regulations took effect on 1 January 2026 and require covered businesses to assess specified processing before it begins, including selling or sharing personal information, processing sensitive personal information and using automated decisionmaking for significant decisions. Existing processing must be assessed by 31 December 2027, material changes trigger updates within 45 days, and the first submission covering 2026 and 2027 is due by 1 April 2028 with executive certification. The identifiable payer is the business privacy, legal or compliance function responsible for CCPA controls. The narrow wedge is product-change intake, processing inventory, evidence assembly, stakeholder sign-off, change-timer control and submission rollup rather than legal advice or a generic policy library. A manual portfolio-mapping sprint can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed workflow that leaves legal judgments and certification with the business.",
+    "evidence": [
+      {
+        "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, ADMT, and Insurance Regulations",
+        "url": "https://cppa.ca.gov/regulations/ccpa_updates",
+        "kind": "official"
+      },
+      {
+        "title": "California Finalizes Regulations to Strengthen Consumers' Privacy",
+        "url": "https://www.cppa.ca.gov/announcements/2025/20250923.html",
+        "kind": "official"
+      },
+      {
+        "title": "Final Regulations Text: Cybersecurity Audits, Risk Assessments, ADMT, and Insurance",
+        "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Map current processing and product-change workflows for 15 mid-market businesses subject to the CCPA; continue only if three pay for a fixed-scope pilot that finds missing assessments, stale evidence or material-change updates their current privacy process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
