@@ -1420,6 +1420,35 @@
     "nextStep": "Map current processing and product-change workflows for 15 mid-market businesses subject to the CCPA; continue only if three pay for a fixed-scope pilot that finds missing assessments, stale evidence or material-change updates their current privacy process does not reliably control.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127178953626730872"
+  },
+  {
+    "id": "2026-11-30-eu-eaa-commerce-release-evidence",
+    "researchedAt": "2026-11-30T05:10:53+04:00",
+    "title": "EAA release-evidence workspace for EU e-commerce services",
+    "country": "European Union",
+    "industry": "E-commerce accessibility compliance software",
+    "status": "qualified",
+    "summary": "A managed release workspace would help EU-facing online sellers test accessible browsing, product information, authentication, checkout and support journeys, document fixes and preserve evidence that services remain conformant as websites and mobile apps change.",
+    "rationale": "The opportunity qualifies because the European Accessibility Act applies to consumer e-commerce services provided after 28 June 2025, and covered service providers must explain how their services meet accessibility requirements, keep that information available while the service operates, maintain procedures that preserve conformity through service and standards changes, and correct non-conformity. Current AccessibleEU monitoring says every Member State has transposed the Act but digital compliance remains inconsistent and stronger enforcement and monitoring are needed. The identifiable payer is a non-micro online seller or commerce platform responsible for the consumer journey. The narrow wedge is deterministic release testing across critical purchase flows, evidence capture, defect ownership and corrective-action tracking rather than another generic scanner or legal-advice product. A fixed-scope manual audit and one shadow release can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service that leaves legal scope and final compliance approval with the operator.",
+    "evidence": [
+      {
+        "title": "Directive (EU) 2019/882 on accessibility requirements for products and services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882",
+        "kind": "official"
+      },
+      {
+        "title": "European Accessibility Act",
+        "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en",
+        "kind": "official"
+      },
+      {
+        "title": "AccessibleEU highlights progress and challenges in accessibility across Europe",
+        "url": "https://accessible-eu-centre.ec.europa.eu/content-corner/news/accessibleeu-highlights-progress-and-challenges-accessibility-across-europe-2026-11-26_en",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit critical purchase journeys and shadow one release for 15 non-micro EU-facing online sellers; continue only if three pay for a fixed-scope pilot that catches accessibility regressions or produces corrective-action evidence their current QA process does not retain.",
+    "promotedInvestigationId": null
   }
 ]
 
