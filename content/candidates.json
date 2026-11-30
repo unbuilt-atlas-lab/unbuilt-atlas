@@ -1450,6 +1450,35 @@
     "nextStep": "Audit critical purchase journeys and shadow one release for 15 non-micro EU-facing online sellers; continue only if three pay for a fixed-scope pilot that catches accessibility regressions or produces corrective-action evidence their current QA process does not retain.",
     "promotedInvestigationId": null,
     "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127209973113663766"
+  },
+  {
+    "id": "2026-11-30-us-prescription-drug-app-release-evidence",
+    "researchedAt": "2026-11-30T07:08:15+04:00",
+    "title": "Prescription-drug app release-evidence workspace",
+    "country": "United States",
+    "industry": "Pharmaceutical digital health compliance software",
+    "status": "qualified",
+    "summary": "A managed release workspace would help prescription-drug sponsors inventory companion-app outputs, distinguish FDA-required labeling from promotional labeling, capture representative software states and prepare review-ready electronic submission evidence before app updates reach users.",
+    "rationale": "The opportunity qualifies because FDA's October 2026 final guidance applies drug-labeling authorities to certain software outputs disseminated by or for prescription-drug sponsors and clarifies when app content is FDA-required labeling, promotional labeling or part of prescribing information. FDA's existing promotional-submission workflow requires in-scope materials to be submitted electronically, creating recurring coordination between product, medical, regulatory and submission teams as app content, rules and user-facing outputs change. The identifiable payer is the drug sponsor responsible for the product and its submissions. The narrow wedge is release-to-output inventory, representative-state capture, classification review, eCTD package validation and approval evidence rather than app development, legal advice or automated regulatory judgment. A retrospective audit of one companion app and its last three releases can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed workspace that leaves classification and submission approval with the sponsor.",
+    "evidence": [
+      {
+        "title": "Regulatory Considerations for Prescription Drug Use-Related Software",
+        "url": "https://www.fda.gov/media/172165/download",
+        "kind": "official"
+      },
+      {
+        "title": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
+        "kind": "official"
+      },
+      {
+        "title": "OPDP eCTD",
+        "url": "https://www.fda.gov/OPDPeCTD",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit one companion app and its last three releases for 15 prescription-drug sponsors; continue only if three pay for a fixed-scope pilot that finds missing output states, classification gaps or submission-package errors their current release process does not reliably catch.",
+    "promotedInvestigationId": null
   }
 ]
 
