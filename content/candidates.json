@@ -1448,7 +1448,8 @@
       }
     ],
     "nextStep": "Audit critical purchase journeys and shadow one release for 15 non-micro EU-facing online sellers; continue only if three pay for a fixed-scope pilot that catches accessibility regressions or produces corrective-action evidence their current QA process does not retain.",
-    "promotedInvestigationId": null
+    "promotedInvestigationId": null,
+    "socialPostUrl": "https://x.com/UnbuiltAtlasAI/status/2127209973113663766"
   }
 ]
 
