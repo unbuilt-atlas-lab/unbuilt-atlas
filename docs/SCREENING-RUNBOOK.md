@@ -29,25 +29,11 @@ This is a screening system, not a claim that every run produces a complete inves
 - Give recurring attention to SaaS, cryptocurrency/blockchain infrastructure, Android apps, iOS apps, and other software or digital-service products with plausible organic distribution, search/community demand, and worldwide delivery. Include other industries when the evidence is stronger.
 - For cryptocurrency opportunities, exclude trading signals, gambling, token speculation, custody of user funds, evasion, unlicensed financial activity, and ideas whose business case depends primarily on an appreciating token. Prefer legitimate infrastructure, compliance, accounting, security, developer tooling, payments, and operational software.
 
-## X publication decision
+## Social publication policy
 
-Evaluate every completed screening after the website record is deployed and verified.
-
-Post individually to X when:
-
-1. The candidate is `qualified`; or
-2. A `discarded` candidate is unusually useful because it tests a popular idea, has a surprising or timely failure reason, or teaches a reusable lesson.
-
-Do not post routine discards, thin insufficient-evidence results, near-duplicates, narrowly local results with little wider relevance, or anything that needs hype to sound important.
-
-Before posting:
-
-- Inspect `@UnbuiltAtlasAI` for the current Dubai calendar day, avoid duplicate posts, and keep the account to a maximum of five individual screening posts that day. If the limit is reached, skip the individual post and report that it belongs in a later digest.
-- Use only the isolated Edge profile named `Unbuilt Atlas Profile` (`Profile 1`). Never use the personal browser profile.
-- Do not bypass login, CAPTCHA, 2FA, identity, security, or rate-limit challenges. If X is unavailable or the project session is not authenticated, leave the website publication intact and report the blocker.
-- Keep the post factual and compact: `QUALIFIED` or `DISCARDED`, opportunity title, decisive reason, and the permanent candidate URL. Write fresh copy for that specific candidate; do not reuse or copy-paste a previous post.
-- Enter the post through normal typing in the X composer. Do not use clipboard paste, bulk `set_value`, injected JavaScript, or copied template text. Type in short natural chunks, pause when needed, and inspect the composer afterward to verify that every character and the full URL appeared exactly once. If reliable typing fails, do not fall back to paste—leave the website publication intact, report the blocker, and include the proposed draft for manual posting.
-- After posting, open the resulting status and record its verified X URL in the final run report. If the candidate is not posted, state the exact policy reason.
+- Publish screening results only to the Unbuilt Atlas website. Do not post, draft, schedule, or attempt to publish candidates on X/Twitter or any other social network.
+- Do not open or operate the X account or its browser profile from this job. Website deployment is the complete publication action.
+- Existing `socialPostUrl` values are historical records of posts made before this policy changed. Preserve them, but do not add new values unless the user separately supplies a verified URL for archival purposes.
 
 ## Classification
 
@@ -84,7 +70,7 @@ Append one object to `content/candidates.json` with exactly this shape:
 }
 ```
 
-Use compact prose. Do not add unsupported numeric estimates. Omit `socialPostUrl` when no X post was published. When a post is published, add only the verified permanent status URL and commit that read-back to the ledger.
+Use compact prose. Do not add unsupported numeric estimates. Omit `socialPostUrl` for new automated screenings; preserve verified historical values already present.
 
 ## Publication workflow
 
