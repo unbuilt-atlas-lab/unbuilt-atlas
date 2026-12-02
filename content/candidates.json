@@ -1707,6 +1707,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with unusually complex WorkSpaces estates; require three commitments to pay for recurring post-migration desktop validation or fleet controls that AWS inventory, migration, verification and rollback tooling does not already provide.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-vcf-license-governance",
+    "researchedAt": "2026-12-02T21:05:00+04:00",
+    "title": "VCF license-coverage governance for Google Cloud VMware Engine",
+    "country": "Worldwide",
+    "industry": "Cloud infrastructure licensing and FinOps software",
+    "status": "qualified",
+    "summary": "A managed workspace would help Google Cloud VMware Engine customers reconcile node-level VCF and vSAN consumption across billing accounts, map Broadcom entitlements and CUD expiries, control key changes and preserve continuous license-coverage evidence.",
+    "rationale": "The opportunity qualifies because Google Cloud VMware Engine becomes mandatory BYOL on 30 June 2027 for on-demand usage, while license-included committed-use discounts must transition as their individual terms expire. Google explicitly defines license management as a recurring cycle spanning all Cloud Billing account IDs, node and storage consumption, procurement and key registration, and warns that insufficient coverage can cause service disruption, loss of SLA coverage or suspension. The identifiable payer is the VMware Engine administrator, billing manager or FinOps team responsible for service continuity and Broadcom entitlement compliance. The narrow wedge is organization-wide reconciliation, expiry and capacity-change control, procurement handoff and attestation evidence rather than replacing Google's per-billing-account registration console. A read-only license and fleet audit can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that stores no production credentials and leaves procurement and compliance attestation with the customer.",
+    "evidence": [
+      {
+        "title": "Latest service announcements",
+        "url": "https://docs.cloud.google.com/vmware-engine/docs/service-announcements",
+        "kind": "official"
+      },
+      {
+        "title": "VCF license management",
+        "url": "https://docs.cloud.google.com/vmware-engine/docs/vcf-license-management",
+        "kind": "official"
+      },
+      {
+        "title": "Register and manage VCF BYOL license keys",
+        "url": "https://docs.cloud.google.com/vmware-engine/docs/license-management",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit VCF and vSAN coverage, CUD expiries and billing-account ownership for 15 organizations operating Google Cloud VMware Engine; continue only if three pay for a fixed-scope pilot that finds entitlement, expiry or capacity-change gaps their current console and procurement process do not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
