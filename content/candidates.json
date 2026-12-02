@@ -1547,6 +1547,40 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with unusually large or complex Application Integration estates; require three commitments to pay for recurring authorization governance that remains useful after the March 2027 migration rather than for one-off inventory, IAM changes and testing.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-uk-t1-settlement-readiness",
+    "researchedAt": "2026-12-02T13:10:19+04:00",
+    "title": "T+1 settlement readiness workspace for UK buy-side firms",
+    "country": "United Kingdom",
+    "industry": "Capital-markets operations and compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help smaller asset managers and alternative firms map settlement dependencies, control trade-date allocations and confirmations, coordinate custodians and outsourced providers, run T+1 tests and preserve readiness and exception evidence.",
+    "rationale": "The opportunity qualifies because the UK government intends T+1 to become the standard securities settlement cycle on 11 October 2027, while the FCA expects firms to implement key changes such as standard settlement instructions and trade-date allocations and confirmations by the end of 2026 and to test internally and with external parties during 2027. The FCA specifically warns that some small and medium-sized asset managers and alternative firms may not understand all required changes and says firms remain responsible for outsourced settlement operations. The identifiable payer is the buy-side firm responsible for an orderly transition and ongoing settlement performance. The narrow wedge is dependency mapping, counterparty readiness, test orchestration, exception root-cause tracking and supervisory evidence rather than another custodian, matching venue or trade-processing system. A manual readiness review and shadow T+1 cycle can test demand cheaply, and no obvious legal or technical constraint prevents a read-only, human-reviewed service using redacted operational data.",
+    "evidence": [
+      {
+        "title": "T+1 Settlement: are firms ready for 2027?",
+        "url": "https://www.fca.org.uk/news/blogs/t1-settlement-are-firms-ready-2027",
+        "kind": "official"
+      },
+      {
+        "title": "Accelerated Settlement (T+1)",
+        "url": "https://www.gov.uk/government/publications/accelerated-settlement-t1",
+        "kind": "official"
+      },
+      {
+        "title": "UK Implementation Plan for T+1 settlement",
+        "url": "https://assets.publishing.service.gov.uk/media/67a4974aa9f973ede06b3c1c/Accelerated_Settlement_Technical_Group_report_-_Feb_2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "FCA expectations for the UK move to T+1 securities settlement",
+        "url": "https://www.fca.org.uk/publication/correspondence/dear-compliance-officer-fca-expectations-uk-t-plus-1-settlement.pdf",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run manual readiness reviews and shadow T+1 cycles with 15 smaller UK asset managers or alternative firms; continue only if three pay for a fixed-scope pilot that finds dependency, timing, counterparty-readiness or settlement-exception gaps their current operating model does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
