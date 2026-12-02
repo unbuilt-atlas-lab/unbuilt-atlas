@@ -1736,6 +1736,40 @@
     ],
     "nextStep": "Audit VCF and vSAN coverage, CUD expiries and billing-account ownership for 15 organizations operating Google Cloud VMware Engine; continue only if three pay for a fixed-scope pilot that finds entitlement, expiry or capacity-change gaps their current console and procurement process do not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-uk-ixbrl-filing-transition",
+    "researchedAt": "2026-12-02T23:09:37+04:00",
+    "title": "iXBRL filing-transition workspace for UK accountancy practices",
+    "country": "United Kingdom",
+    "industry": "Accounting software and corporate filing compliance",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory an accountancy practice's company clients, map each accounts type to compatible iXBRL software, coordinate presenter credentials and track test filings before Companies House closes web and paper accounts filing.",
+    "rationale": "The mandatory transition is material: from 1 April 2028 all companies must file accounts in iXBRL using commercial software, with no transition period for accounts due after that date. The generic workspace is discarded because the recurring job is already absorbed by a mature accounts-production market and the official filing channel. Companies House lists 50 products from 37 suppliers for unaudited small-company accounts alone, including subscriptions, one-off filing tools, amendment support and established practice suites; software filing already returns immediate acceptance or rejection acknowledgements and reduces filing errors. Companies House also publishes the interface and validation specifications for software developers. A consultant may sell one-off migration help, but the evidence does not support a durable standalone workspace or recurring payer once practices select and deploy their filing package.",
+    "evidence": [
+      {
+        "title": "Using software to file your company's information",
+        "url": "https://www.gov.uk/guidance/using-software-to-file-your-companys-information",
+        "kind": "official"
+      },
+      {
+        "title": "Companies House update to accounts filing from April 2028",
+        "url": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
+        "kind": "official"
+      },
+      {
+        "title": "Software providers for unaudited small company accounts",
+        "url": "https://www.gov.uk/software-company-accounts/y/unaudited/small-accounts",
+        "kind": "official"
+      },
+      {
+        "title": "Technical interface specifications for Companies House software",
+        "url": "https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 accountancy practices with large mixed client portfolios; require three commitments to pay for recurring cross-package validation or exception controls that remain useful after April 2028 rather than for one-off software selection and migration.",
+    "promotedInvestigationId": null
   }
 ]
 
