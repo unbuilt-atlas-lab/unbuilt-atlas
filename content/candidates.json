@@ -1799,6 +1799,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with unusually complex account structures or support contracts; require three commitments to pay for recurring support-cost governance that remains useful after the January 2027 transition rather than for one-off plan selection and enrollment.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-worldwide-workbench-python310-migration",
+    "researchedAt": "2026-12-03T02:07:24+04:00",
+    "title": "Python 3.10 image migration service for Vertex AI Workbench",
+    "country": "Worldwide",
+    "industry": "Cloud AI infrastructure migration",
+    "status": "discarded",
+    "summary": "A managed service would inventory custom Vertex AI Workbench containers based on Google's retired Python 3.10 images, rebuild them on active images and coordinate notebook compatibility testing before the old artifacts are deleted.",
+    "rationale": "The maintenance need is real: Google ended support for its Python 3.10 Workbench images on 1 November 2026 and says the artifacts will be deleted on 15 December 2026, after which newly created instances that reference them will not work as expected; existing instances continue but receive no further patches. The generic opportunity is discarded because Google prescribes the direct migration: change the Dockerfile FROM line to an active Python 3.11 or 3.14 image, rebuild and redeploy. Workbench already publishes current image versions and a standard support lifecycle, so this is a finite base-image upgrade with a small, native remediation path rather than a durable independent workflow or recurring software payer.",
+    "evidence": [
+      {
+        "title": "Vertex AI release notes",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+        "kind": "official"
+      },
+      {
+        "title": "Image versioning and lifecycle",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/instances/image-versioning",
+        "kind": "official"
+      },
+      {
+        "title": "Create an instance using a custom container",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/instances/create-custom-container",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with large customized Workbench estates; require three commitments to pay for recurring notebook-image governance that remains useful after the Python 3.10 artifacts are removed rather than for a one-off Docker base-image replacement.",
+    "promotedInvestigationId": null
   }
 ]
 
