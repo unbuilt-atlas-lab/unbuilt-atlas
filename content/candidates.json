@@ -1639,6 +1639,40 @@
     ],
     "nextStep": "Audit admission policies and run shadow comparisons for 15 organizations operating GKE fleets; continue only if three pay for a fixed-scope pilot that finds translation, coverage or enforcement differences their current migration process does not reliably catch.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-google-secops-api-regression",
+    "researchedAt": "2026-12-02T18:08:55+04:00",
+    "title": "Google SecOps API migration regression gate",
+    "country": "Worldwide",
+    "industry": "Security operations developer tooling",
+    "status": "qualified",
+    "summary": "A managed test gate would help security teams and MSSPs inventory legacy Google SecOps SIEM and SOAR API usage, map endpoints and data models, replay representative automations against regional Chronicle APIs and preserve cutover evidence.",
+    "rationale": "The opportunity qualifies because legacy Backstory and Ingestion APIs shut down on 20 July 2027, while legacy SOAR APIs and API keys stop functioning after 31 March 2027. Google requires teams with custom scripts, integrations and third-party tools to change authentication, regional endpoints, request payloads and response handling, and it recommends staging before production. Google also warns that upgraded Chronicle actions can produce different outputs and that playbooks must be reviewed, creating a specific wedge for usage discovery, fixture-based differential replay, playbook-output regression and cutover evidence rather than generic migration tracking. The identifiable payer is the enterprise security team or MSSP responsible for uninterrupted detections, ingestion and response automation. A read-only code and log audit plus replay of a small automation set can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service using synthetic events and customer-controlled staging environments.",
+    "evidence": [
+      {
+        "title": "Google Security Operations product deprecations",
+        "url": "https://docs.cloud.google.com/chronicle/docs/deprecations",
+        "kind": "official"
+      },
+      {
+        "title": "Migrate from legacy SIEM API to Chronicle API",
+        "url": "https://docs.cloud.google.com/chronicle/docs/reference/migrate-from-legacy-api-to-chronicle-api",
+        "kind": "official"
+      },
+      {
+        "title": "Migrate to Chronicle API",
+        "url": "https://docs.cloud.google.com/chronicle/docs/soar/admin-tasks/advanced/api-migration-guide",
+        "kind": "official"
+      },
+      {
+        "title": "Integrate Google Chronicle with Google SecOps",
+        "url": "https://docs.cloud.google.com/chronicle/docs/soar/marketplace-integrations/google-chronicle",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit legacy API calls and replay representative SIEM and SOAR automations for 15 Google SecOps customers or MSSPs; continue only if three pay for a fixed-scope pilot that catches payload, response or playbook-output regressions their current migration process misses.",
+    "promotedInvestigationId": null
   }
 ]
 
