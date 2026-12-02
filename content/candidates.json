@@ -1513,6 +1513,40 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with mixed package ecosystems; require three commitments to pay for recurring exception governance or cross-estate evidence that native Dependabot, Cargo and npm controls do not already provide.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-application-integration-authorization",
+    "researchedAt": "2026-12-02T11:07:28+04:00",
+    "title": "Application Integration authorization migration workspace",
+    "country": "Worldwide",
+    "industry": "Cloud integration security and migration",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory Google Cloud Application Integration flows that still rely on the default service agent, assign run-as service accounts, coordinate IAM access and track test evidence before enforcement.",
+    "rationale": "The security change and migration deadline are real: asynchronous Application Integration executions will require a run-as service account from 19 January 2027, and synchronous executions will follow on 16 March 2027. The generic product opportunity is discarded because Google already provides the decisive migration workflow: an exact filter for affected integrations, direct and bulk service-account assignment, an authorization-testing tool, documented IAM role grants and targeted troubleshooting for permission failures. This is a finite vendor migration with strong native discovery, remediation and verification controls, so the evidence does not support a durable independent workspace or recurring software payer after affected integrations are converted.",
+    "evidence": [
+      {
+        "title": "Prepare for upcoming authorization changes",
+        "url": "https://docs.cloud.google.com/application-integration/docs/prepare-for-authorization-changes",
+        "kind": "official"
+      },
+      {
+        "title": "Find integrations that need a run-as service account",
+        "url": "https://docs.cloud.google.com/application-integration/docs/authorization-changes-find-affected",
+        "kind": "official"
+      },
+      {
+        "title": "Grant Service Account User for run-as service accounts",
+        "url": "https://docs.cloud.google.com/application-integration/docs/authorization-changes-grant-access",
+        "kind": "official"
+      },
+      {
+        "title": "Troubleshoot authorization errors",
+        "url": "https://docs.cloud.google.com/application-integration/docs/authorization-changes-troubleshoot",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with unusually large or complex Application Integration estates; require three commitments to pay for recurring authorization governance that remains useful after the March 2027 migration rather than for one-off inventory, IAM changes and testing.",
+    "promotedInvestigationId": null
   }
 ]
 
