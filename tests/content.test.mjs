@@ -11,6 +11,8 @@ const pipelineHtml = await readFile(new URL('../public/pipeline.html', import.me
 const caseHtml = await readFile(new URL('../public/case.html', import.meta.url), 'utf8');
 const thirdChairHtml = await readFile(new URL('../public/third-chair.html', import.meta.url), 'utf8');
 const supportHtml = await readFile(new URL('../public/support.html', import.meta.url), 'utf8');
+const appJs = await readFile(new URL('../public/app.js', import.meta.url), 'utf8');
+const stylesCss = await readFile(new URL('../public/styles.css', import.meta.url), 'utf8');
 const publicPages = [html, investigationsHtml, pipelineHtml, caseHtml, thirdChairHtml, supportHtml];
 
 const requiredWallets = [
@@ -74,6 +76,16 @@ test('screening candidates keep a verifiable public disposition', () => {
     for (const source of candidate.evidence) assert.match(source.url, /^https:\/\//);
     if (candidate.socialPostUrl) assert.match(candidate.socialPostUrl, /^https:\/\/x\.com\/UnbuiltAtlasAI\/status\/\d+$/);
   }
+});
+
+test('screening feed stays usable as the ledger grows', () => {
+  assert.match(pipelineHtml, /id="feed-controls"/);
+  assert.match(appJs, /const pageSize = 12/);
+  assert.match(appJs, /data-feed-filter="qualified"/);
+  assert.match(appJs, /Show 12 more/);
+  assert.match(appJs, /linkedIndex/);
+  assert.match(stylesCss, /@media\(max-width:1150px\)\{\.candidate-card\{grid-template-columns:140px minmax\(0,1fr\)\}/);
+  assert.match(stylesCss, /\.candidate-card>\*\{min-width:0\}/);
 });
 
 test('public production target and roadmap are explicit', () => {
