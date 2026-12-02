@@ -1828,6 +1828,30 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with large customized Workbench estates; require three commitments to pay for recurring notebook-image governance that remains useful after the Python 3.10 artifacts are removed rather than for a one-off Docker base-image replacement.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-worldwide-github-account-limits",
+    "researchedAt": "2026-12-03T03:05:00+04:00",
+    "title": "GitHub account-limit readiness workspace",
+    "country": "Worldwide",
+    "industry": "Developer platform governance",
+    "status": "discarded",
+    "summary": "A managed workspace would track GitHub organization and enterprise user, team and organization counts, forecast threshold crossings and coordinate consolidation before new additions are blocked.",
+    "rationale": "The limits and potential disruption are real: from 5 January 2027 GitHub applies soft and hard thresholds to users, teams and organizations, and growth actions can be blocked at a hard limit. The generic opportunity is discarded because the affected population is restricted to exceptionally large accounts and GitHub already supplies the decisive controls: in-product warnings, email notifications and audit-log events at both thresholds, plus account-team support and possible custom limits for customers already beyond the standard boundaries. Existing resources are not removed or disabled. This leaves occasional enterprise architecture or consolidation work, not a broad recurring workflow with a credible independent software payer.",
+    "evidence": [
+      {
+        "title": "Upcoming GitHub platform limits protect the customer experience",
+        "url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+        "kind": "official"
+      },
+      {
+        "title": "Organization and enterprise account limits",
+        "url": "https://docs.github.com/enterprise-cloud@latest/organizations/managing-organization-settings/organization-and-enterprise-account-limits",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations near a published threshold; require three commitments to pay for recurring governance that GitHub's warnings, audit events, account-team support and custom-limit process do not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
