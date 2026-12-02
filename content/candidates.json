@@ -1581,6 +1581,35 @@
     ],
     "nextStep": "Run manual readiness reviews and shadow T+1 cycles with 15 smaller UK asset managers or alternative firms; continue only if three pay for a fixed-scope pilot that finds dependency, timing, counterparty-readiness or settlement-exception gaps their current operating model does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-github-oauth-fragment-migration",
+    "researchedAt": "2026-12-02T15:08:21+04:00",
+    "title": "GitHub OAuth redirect-fragment migration workspace",
+    "country": "Worldwide",
+    "industry": "Developer identity and application-security migration",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory GitHub OAuth Apps and GitHub Apps whose authorization callback URLs contain fragments, coordinate configuration changes and track sign-in verification before GitHub begins rejecting those requests.",
+    "rationale": "The disruption and security rationale are real: from 1 February 2027 GitHub will reject OAuth authorization requests whose redirect URI contains a URL fragment, matching the OAuth 2.0 requirement that redirect endpoints must not include fragments. The generic product opportunity is discarded because the affected condition is narrow, the remediation is simply to remove the fragment, and GitHub already exposes warnings in app settings and to users during sign-in before enforcement. This is a finite configuration cleanup rather than a durable recurring workflow, so the evidence does not support an independent software payer after affected callback URLs are corrected.",
+    "evidence": [
+      {
+        "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+        "kind": "official"
+      },
+      {
+        "title": "Authorizing OAuth apps",
+        "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+        "kind": "official"
+      },
+      {
+        "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+        "url": "https://www.rfc-editor.org/info/rfc6749/",
+        "kind": "standard"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with large GitHub App portfolios; require three commitments to pay for recurring redirect-policy governance or authentication regression work that remains useful after fragment-bearing callback URLs are removed.",
+    "promotedInvestigationId": null
   }
 ]
 
