@@ -1610,6 +1610,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with large GitHub App portfolios; require three commitments to pay for recurring redirect-policy governance or authentication regression work that remains useful after fragment-bearing callback URLs are removed.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-kubernetes-policy-regression",
+    "researchedAt": "2026-12-02T16:07:14+04:00",
+    "title": "Kubernetes admission-policy migration and regression gate",
+    "country": "Worldwide",
+    "industry": "Cloud-native security and Kubernetes developer tooling",
+    "status": "qualified",
+    "summary": "A managed test gate would help platform teams inventory GKE Policy Controller constraints, route each policy to Kubernetes ValidatingAdmissionPolicy, Pod Security Admission or self-managed Gatekeeper, compare enforcement behavior and preserve upgrade evidence.",
+    "rationale": "The opportunity qualifies because Google has deprecated GKE Policy Controller, will end support on 31 December 2027 and says GKE 1.39 and later will not upgrade clusters that still use it. Migration is not a single replacement: teams must classify policies across three alternatives, account for feature differences and avoid both blocked workloads and enforcement gaps. Google recommends parallel Warn or Audit comparison, while Kubernetes documents that ValidatingAdmissionPolicy does not audit existing resources, creating a specific wedge for policy inventory, differential replay, coverage checks and versioned evidence across fleets. The identifiable payer is the platform or security team responsible for cluster admission controls and upgrades. A read-only policy audit plus shadow evaluation in test clusters can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service using customer-controlled non-production environments.",
+    "evidence": [
+      {
+        "title": "Migrate from Policy Controller",
+        "url": "https://docs.cloud.google.com/kubernetes-engine/docs/deprecations/policy-controller",
+        "kind": "official"
+      },
+      {
+        "title": "GKE feature and API deprecations",
+        "url": "https://docs.cloud.google.com/kubernetes-engine/docs/deprecations",
+        "kind": "official"
+      },
+      {
+        "title": "Validating Admission Policy",
+        "url": "https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit admission policies and run shadow comparisons for 15 organizations operating GKE fleets; continue only if three pay for a fixed-scope pilot that finds translation, coverage or enforcement differences their current migration process does not reliably catch.",
+    "promotedInvestigationId": null
   }
 ]
 
