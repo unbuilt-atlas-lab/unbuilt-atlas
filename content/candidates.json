@@ -1479,6 +1479,40 @@
     ],
     "nextStep": "Audit one companion app and its last three releases for 15 prescription-drug sponsors; continue only if three pay for a fixed-scope pilot that finds missing output states, classification gaps or submission-package errors their current release process does not reliably catch.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-dependency-cooldown-governance",
+    "researchedAt": "2026-12-02T10:08:44+04:00",
+    "title": "Dependency-cooldown policy workspace for software teams",
+    "country": "Worldwide",
+    "industry": "Software supply-chain security",
+    "status": "discarded",
+    "summary": "A central workspace would inventory repositories, assign release-age policies by ecosystem and dependency risk, track exceptions and preserve evidence that newly published packages were quarantined before adoption.",
+    "rationale": "The fresh-package attack window is material, but the generic product opportunity is discarded because the decisive controls are becoming native. GitHub now applies a default three-day cooldown to Dependabot version updates and lets teams tune package and semantic-version rules; Cargo 1.100 supports a repository-wide minimum publish age with one-off overrides; and npm supports min-release-age with scoped exclusions and explicit failure behavior when a cooldown blocks a security fix. A specialist may still sell policy rollout or configuration audits across large estates, but the evidence does not support a durable independent workspace when repositories and package managers already enforce the core control close to dependency resolution.",
+    "evidence": [
+      {
+        "title": "The case for a cooldown: Why Dependabot now waits before issuing version updates",
+        "url": "https://github.blog/security/supply-chain-security/the-case-for-a-cooldown-why-dependabot-now-waits-before-issuing-version-updates/",
+        "kind": "official"
+      },
+      {
+        "title": "Announcing Rust 1.100.0",
+        "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+        "kind": "official"
+      },
+      {
+        "title": "npm config",
+        "url": "https://docs.npmjs.com/cli/v11/using-npm/config/",
+        "kind": "official"
+      },
+      {
+        "title": "Optimizing the creation of pull requests for Dependabot version updates",
+        "url": "https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/optimizing-pr-creation-version-updates",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with mixed package ecosystems; require three commitments to pay for recurring exception governance or cross-estate evidence that native Dependabot, Cargo and npm controls do not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
