@@ -1770,6 +1770,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 accountancy practices with large mixed client portfolios; require three commitments to pay for recurring cross-package validation or exception controls that remain useful after April 2028 rather than for one-off software selection and migration.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-worldwide-aws-support-plan-transition",
+    "researchedAt": "2026-12-03T00:07:37+04:00",
+    "title": "AWS support-plan transition advisory for multi-account organizations",
+    "country": "Worldwide",
+    "industry": "Cloud support and FinOps advisory software",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory AWS accounts on retiring Developer or Business Support plans, compare Business Support+ and Enterprise economics, coordinate approvals and track enrollment before the legacy plans end.",
+    "rationale": "The transition is real: AWS will discontinue Developer Support and Business Support on 1 January 2027, requiring affected customers that want paid technical support to choose a current plan. The generic opportunity is discarded because the decision and migration workflow are already native and short-lived. AWS publishes the full tiered pricing, calculates estimates in its Support Plans console, compares plan features and lets a management account enroll an entire AWS Organization in Business Support+. Once organizations select and activate a plan, there is no independent recurring workflow to manage, so the evidence supports occasional cloud-cost advice rather than a durable standalone product or specialist workspace.",
+    "evidence": [
+      {
+        "title": "Developer, Business, and Enterprise On-Ramp end of support",
+        "url": "https://docs.aws.amazon.com/awssupport/latest/user/support-plans-eos.html",
+        "kind": "official"
+      },
+      {
+        "title": "AWS Support Plan Pricing",
+        "url": "https://aws.amazon.com/premiumsupport/pricing/",
+        "kind": "official"
+      },
+      {
+        "title": "Change AWS Support Plans",
+        "url": "https://docs.aws.amazon.com/awssupport/latest/user/changing-support-plans.html",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with unusually complex account structures or support contracts; require three commitments to pay for recurring support-cost governance that remains useful after the January 2027 transition rather than for one-off plan selection and enrollment.",
+    "promotedInvestigationId": null
   }
 ]
 
