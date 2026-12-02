@@ -1673,6 +1673,40 @@
     ],
     "nextStep": "Audit legacy API calls and replay representative SIEM and SOAR automations for 15 Google SecOps customers or MSSPs; continue only if three pay for a fixed-scope pilot that catches payload, response or playbook-output regressions their current migration process misses.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-02-worldwide-workspaces-pcoip-migration",
+    "researchedAt": "2026-12-02T20:05:00+04:00",
+    "title": "Amazon WorkSpaces PCoIP migration workspace",
+    "country": "Worldwide",
+    "industry": "Cloud desktop migration and end-user computing",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory PCoIP-based Amazon WorkSpaces, classify protocol-only and operating-system migrations, coordinate user testing and track conversion to Amazon DCV before PCoIP support ends.",
+    "rationale": "The deadline and operational work are real: PCoIP-based WorkSpaces Personal stops working after 31 October 2027, and estates may need network, client, operating-system, application, peripheral and Zero Client changes. The generic product opportunity is discarded because AWS already provides the decisive end-to-end controls: fleet inventory and classification, CSV approval, dry runs, bulk protocol modification or bundle migration, state validation, retries, execution reports, multi-region verification and automatic rollback for failed protocol changes. AWS also publishes a pilot and user-acceptance-testing plan. This is a finite vendor migration with unusually complete native tooling, so the evidence does not support a durable independent workspace or recurring software payer after the fleet is converted.",
+    "evidence": [
+      {
+        "title": "PCoIP-based WorkSpaces Personal end of support",
+        "url": "https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-pcoip-end-of-support.html",
+        "kind": "official"
+      },
+      {
+        "title": "Seamlessly Migrate and Modernize Your Amazon WorkSpaces",
+        "url": "https://aws.amazon.com/blogs/desktop-and-application-streaming/seamlessly-migrate-and-modernize-your-amazon-workspaces/",
+        "kind": "official"
+      },
+      {
+        "title": "Amazon WorkSpaces Personal simplifies bulk PCoIP to DCV protocol migration",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/07/amazon-workspaces-personal-pcoip/",
+        "kind": "official"
+      },
+      {
+        "title": "Migrate a WorkSpace in WorkSpaces Personal",
+        "url": "https://docs.aws.amazon.com/workspaces/latest/adminguide/migrate-workspaces.html",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with unusually complex WorkSpaces estates; require three commitments to pay for recurring post-migration desktop validation or fleet controls that AWS inventory, migration, verification and rollback tooling does not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
