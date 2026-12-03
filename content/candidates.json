@@ -2031,6 +2031,35 @@
     ],
     "nextStep": "Reopen after final sector codes are made; then audit 15 regulated entities in one sector and continue only if three will pay for a recurring evidence, handoff or assurance workflow that their existing fraud and compliance systems do not already provide.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-us-food-traceability-readiness",
+    "researchedAt": "2026-12-03T15:05:00+04:00",
+    "title": "Food traceability readiness drills for US supply chains",
+    "country": "United States",
+    "industry": "Food safety compliance and supply-chain software",
+    "status": "qualified",
+    "summary": "A managed readiness service would help food producers, processors, distributors, retailers and restaurants map traceability events, reconcile lot-code data across partners and rehearse a 24-hour FDA records request before the enforcement date.",
+    "rationale": "The opportunity qualifies because covered businesses handling foods on the FDA Food Traceability List must maintain event-level key data and traceability plans and be able to provide requested records in an electronic sortable spreadsheet within 24 hours. FDA's 2026 tabletop exercises found significant gaps in information retention and sharing, uneven readiness around lot-code source data, data-quality problems and challenges caused by inconsistent buyer requirements. The identifiable payer is the covered food business responsible for retrieving its records even when headquarters, vendors or other partners maintain them. The narrow wedge is cross-partner data mapping, mock-request drills, exception remediation and evidence preservation rather than another ERP or legal-advice product. A fixed-scope tabletop using one product and date range can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service that uses redacted records and leaves compliance decisions with the business.",
+    "evidence": [
+      {
+        "title": "FDA Traceability Readiness Tabletop Exercises Final Report",
+        "url": "https://www.fda.gov/media/192993/download",
+        "kind": "primary-research"
+      },
+      {
+        "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods",
+        "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+        "kind": "official"
+      },
+      {
+        "title": "Frequently Asked Questions: FSMA Food Traceability Rule",
+        "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma-food-traceability-rule",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run one-product mock FDA requests with 15 covered food businesses across producers, processors, distributors, retailers and restaurants; continue only if three pay for a fixed-scope pilot that finds missing lot-code, event or partner-handoff data their current systems do not reliably retrieve within 24 hours.",
+    "promotedInvestigationId": null
   }
 ]
 
