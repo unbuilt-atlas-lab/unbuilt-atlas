@@ -1852,6 +1852,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations near a published threshold; require three commitments to pay for recurring governance that GitHub's warnings, audit events, account-team support and custom-limit process do not already provide.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-us-cra-reporting-central-transition",
+    "researchedAt": "2026-12-03T05:05:00+04:00",
+    "title": "CRA Reporting Central transition workspace for US banks",
+    "country": "United States",
+    "industry": "Bank regulatory reporting software",
+    "status": "discarded",
+    "summary": "A managed workspace would help US banks prepare CRA aggregate data, validate XML, coordinate Reporting Central credentials and preserve submission evidence before the 2027 reporting cycle.",
+    "rationale": "The reporting obligation and process change are real: covered banks must report annual CRA data, and beginning with 2027 data Reporting Central adds XML upload, manual entry and pre-submission validity checks. The generic opportunity is discarded because the FFIEC will continue to provide free year-specific Data Entry Software for aggregation, Reporting Central itself performs enhanced validation and manual entry, existing alternative submission methods remain available, and the XML specification and credentialing process are being supplied through official channels. This leaves occasional vendor-integration or implementation work, not a durable standalone workflow with a clear independent software payer.",
+    "evidence": [
+      {
+        "title": "Transition to Reporting Central",
+        "url": "https://www.ffiec.gov/data/cra/transition-to-reporting-central",
+        "kind": "official"
+      },
+      {
+        "title": "Software Downloads",
+        "url": "https://www.ffiec.gov/data/cra/software-downloads",
+        "kind": "official"
+      },
+      {
+        "title": "Reporting Criteria",
+        "url": "https://www.ffiec.gov/data/cra/reporting-criteria",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 covered banks and their reporting vendors; require three commitments to pay for recurring cross-system reconciliation or exception controls that the FFIEC software, Reporting Central validation and existing submission options do not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
