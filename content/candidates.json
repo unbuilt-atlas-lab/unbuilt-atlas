@@ -2273,6 +2273,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with heavily customized direct v1beta1 integrations; require three commitments to pay for recurring Storage API compatibility governance that remains useful after the endpoint and libraries are upgraded rather than for a one-off migration.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-amb-migration-regression",
+    "researchedAt": "2026-12-04T03:05:00+04:00",
+    "title": "Amazon Managed Blockchain migration regression service",
+    "country": "Worldwide",
+    "industry": "Blockchain infrastructure migration and reliability testing",
+    "status": "qualified",
+    "summary": "A managed migration and regression service would help Amazon Managed Blockchain customers inventory node, RPC, indexed-query and Hyperledger Fabric dependencies, select replacement infrastructure, compare representative outputs and control staged cutover before service shutdown.",
+    "rationale": "The opportunity qualifies because Amazon Managed Blockchain ends on 29 September 2027 across materially different workloads, and AWS tells existing customers to begin planning now. RPC applications must change authentication and network controls and validate methods, history, subscriptions, limits and synchronization; AMB Query is explicitly not an endpoint-only migration and can require field normalization, composed provider records, new pagination and confirmation semantics; Hyperledger Fabric customers may need to rebuild identities, policies, chaincode and network state across participating organizations. The identifiable payer is the existing AMB customer responsible for application continuity. The narrow wedge is workload discovery, captured-fixture differential replay, parity and latency evidence, staged traffic shift and rollback control rather than node hosting, custody or transaction execution. A read-only dependency audit plus replay of representative finalized-chain responses can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service using customer-controlled test credentials and environments.",
+    "evidence": [
+      {
+        "title": "Amazon Managed Blockchain end of support",
+        "url": "https://docs.aws.amazon.com/managed-blockchain/latest/hyperledger-fabric-dev/managed-blockchain-end-of-support.html",
+        "kind": "official"
+      },
+      {
+        "title": "Migrating Amazon Managed Blockchain Node and RPC Workloads",
+        "url": "https://docs.aws.amazon.com/managed-blockchain/latest/ethereum-dev/migrating-node-rpc-workloads.html",
+        "kind": "official"
+      },
+      {
+        "title": "Migrating Amazon Managed Blockchain Query Workloads",
+        "url": "https://docs.aws.amazon.com/managed-blockchain/latest/ambq-dg/migrating-query-workloads.html",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit AMB dependencies and replay representative RPC or indexed-query fixtures for 15 existing customers; continue only if three pay for a fixed-scope pilot that finds parity, authentication, network, latency or cutover risks their current migration process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
