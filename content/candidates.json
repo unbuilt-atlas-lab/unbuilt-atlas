@@ -2089,6 +2089,35 @@
     ],
     "nextStep": "Run one-product, one-shipment readiness drills with 15 medium or large EU importers before 30 December 2026; continue only if three pay for a fixed-scope pilot that finds supplier-data, geolocation, risk-review or acceptance-system failures their current process does not reliably catch.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-worldwide-workspace-agent-migration",
+    "researchedAt": "2026-12-03T18:08:00+04:00",
+    "title": "Google Workspace agent-access migration gate",
+    "country": "Worldwide",
+    "industry": "AI integration and enterprise developer tooling",
+    "status": "qualified",
+    "summary": "A managed migration and regression gate would help external AI product teams inventory direct Google Workspace API usage, move agent workflows to official MCP servers or gwscli, isolate OAuth clients and replay critical actions before the February 2027 enforcement date.",
+    "rationale": "The opportunity qualifies because Google will require external AI products that use Workspace data to access Gmail, Calendar, Chat, Drive, Docs, Sheets and Slides through official MCP servers or gwscli from 1 February 2027, while also requiring separate OAuth clients from non-AI functionality. The same change introduces tiered quotas, paid overage for higher tiers and restrictions on pooling or evading limits, making migration correctness, quota behavior and cost part of the release problem. The identifiable payer is the AI SaaS or agent vendor responsible for uninterrupted customer workflows. The narrow wedge is usage discovery, tool and permission mapping, fixture-based replay, quota and billing tests, fallback checks and migration evidence rather than another agent platform or Workspace connector. A read-only code audit plus replay of representative workflows in customer-controlled test tenants can falsify demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service using synthetic data.",
+    "evidence": [
+      {
+        "title": "Google Workspace developer release notes",
+        "url": "https://developers.google.com/workspace/release-notes",
+        "kind": "official"
+      },
+      {
+        "title": "Usage tiers and quotas for Google Workspace APIs and MCP servers",
+        "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+        "kind": "official"
+      },
+      {
+        "title": "Workspace AI Tools Addendum",
+        "url": "https://workspace.google.com/terms/ai-tools/",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit direct Workspace API usage and replay representative Gmail, Calendar and Drive workflows for 15 external AI product teams; continue only if three pay for a fixed-scope pilot that finds migration, permission, quota or fallback failures their current integration tests miss.",
+    "promotedInvestigationId": null
   }
 ]
 
