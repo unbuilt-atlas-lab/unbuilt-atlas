@@ -2002,6 +2002,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with legacy CI appliances or embedded Git clients; require three commitments to pay for recurring SSH compatibility governance that remains useful after the January 2027 algorithm removal rather than for a one-off client upgrade.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-australia-scam-compliance-workspace",
+    "researchedAt": "2026-12-03T13:11:38+04:00",
+    "title": "Scams Prevention Framework compliance workspace",
+    "country": "Australia",
+    "industry": "Fraud prevention and regulatory compliance software",
+    "status": "discarded",
+    "summary": "A cross-sector workspace would help Australian banks, telecommunications providers and covered digital platforms map scam-prevention controls, coordinate case evidence and prepare regulator-ready records before the framework starts.",
+    "rationale": "The compliance problem is material: the Scams Prevention Framework starts on 31 March 2027 and creates prevention, detection, disruption, response, reporting and governance duties across designated sectors. The generic cross-sector product is discarded because the operational codes are still being developed separately for banking, telecommunications and digital platforms, while the digital-platform rules deliberately limit coverage to services meeting large revenue and Australian-user thresholds. That leaves a concentrated enterprise buyer set, sector-specific workflows and no stable common control model to productize before final codes are made. Specialist readiness consulting may be saleable, but current evidence does not support a durable shared workspace with a clear independent software wedge.",
+    "evidence": [
+      {
+        "title": "Scams Prevention Framework",
+        "url": "https://www.accc.gov.au/about-us/scams-prevention-framework",
+        "kind": "official"
+      },
+      {
+        "title": "Scams Prevention Framework | ASIC",
+        "url": "https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework",
+        "kind": "official"
+      },
+      {
+        "title": "Competition and Consumer (Scams Prevention Framework) Rules 2026",
+        "url": "https://www.legislation.gov.au/F2026L01140/asmade",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen after final sector codes are made; then audit 15 regulated entities in one sector and continue only if three will pay for a recurring evidence, handoff or assurance workflow that their existing fraud and compliance systems do not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
