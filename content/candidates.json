@@ -2210,6 +2210,40 @@
     ],
     "nextStep": "Convert and validate one certification-data package for 15 smaller FedRAMP cloud providers; continue only if three pay for a fixed-scope pilot that finds schema, trust-center, package-history or recurring-report gaps their current compliance process does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-looker-upgrade-regression",
+    "researchedAt": "2026-12-04T00:08:25+04:00",
+    "title": "Looker upgrade regression gate for BI teams",
+    "country": "Worldwide",
+    "industry": "Business intelligence reliability and developer tooling",
+    "status": "qualified",
+    "summary": "A managed regression gate would help Looker teams replay critical dashboards, schedules, embedded journeys, API calls and database connections in staging before platform updates reach production.",
+    "rationale": "The opportunity qualifies because Google is accelerating emergency Looker updates through 16 December 2026, overriding maintenance holds for Google-hosted instances while requiring customer-hosted deployments to upgrade manually. Google advises teams to review intervening release notes, test the new version in staging and verify Looker functionality, with updates capable of changing features and underlying behavior. The recurring monthly release cycle makes this more than a one-time patch. The identifiable payer is the data-platform or BI team responsible for reliable analytics delivery. The narrow wedge is fixture-based before-and-after regression across business-critical content, schedules, embeds, APIs and database connections with versioned evidence rather than another hosting or upgrade service. A fixed-scope staging replay can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product using synthetic or customer-approved test data.",
+    "evidence": [
+      {
+        "title": "Looker release notes",
+        "url": "https://docs.cloud.google.com/looker/docs/release-notes",
+        "kind": "official"
+      },
+      {
+        "title": "Preparing your Looker deployment for updates",
+        "url": "https://docs.cloud.google.com/looker/docs/updating-your-looker-instance",
+        "kind": "official"
+      },
+      {
+        "title": "Updating a customer-hosted Looker instance",
+        "url": "https://docs.cloud.google.com/looker/docs/updating-looker-instance",
+        "kind": "official"
+      },
+      {
+        "title": "Looker release overview",
+        "url": "https://docs.cloud.google.com/looker/docs/release-overview",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Replay a fixed set of dashboards, schedules, embeds, API calls and database connections before and after one staging upgrade for 15 Looker teams; continue only if three pay for a pilot that catches release regressions or produces evidence their current update process does not retain.",
+    "promotedInvestigationId": null
   }
 ]
 
