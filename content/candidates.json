@@ -1973,6 +1973,35 @@
     ],
     "nextStep": "Audit workflow-log secret scanning, retained logs and response ownership across 15 GitHub Enterprise organizations; continue only if three pay for a fixed-scope pilot that finds unreviewed alerts, exposed historical credentials or response handoff gaps their current GitHub process does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-worldwide-github-ssh-algorithm-migration",
+    "researchedAt": "2026-12-03T11:07:22+04:00",
+    "title": "GitHub SSH algorithm migration workspace",
+    "country": "Worldwide",
+    "industry": "Developer infrastructure and authentication migration",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory Git clients, CI systems and developer tools that connect to GitHub over SSH, identify obsolete signature or key-exchange support and coordinate upgrades before GitHub removes the algorithms.",
+    "rationale": "The compatibility deadline is real: GitHub will remove the ssh-rsa SHA-1 signature type and diffie-hellman-group-exchange-sha256 key exchange on 13 January 2027, with a brownout on 9 December 2026. The generic opportunity is discarded because the affected condition is narrow and the remediation is finite. HTTPS remotes are unaffected; existing RSA keys can remain when the client supports RSA with SHA-2; and older clients can be upgraded or moved to Ed25519 or ECDSA. GitHub also provides a one-command SSH connection test and direct key-generation guidance. This supports occasional estate auditing for unusual legacy CI appliances, not a durable independent workspace or recurring software payer after incompatible clients are upgraded.",
+    "evidence": [
+      {
+        "title": "Security improvements for SSH",
+        "url": "https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/",
+        "kind": "official"
+      },
+      {
+        "title": "Testing your SSH connection",
+        "url": "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection",
+        "kind": "official"
+      },
+      {
+        "title": "Generating a new SSH key and adding it to the ssh-agent",
+        "url": "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with legacy CI appliances or embedded Git clients; require three commitments to pay for recurring SSH compatibility governance that remains useful after the January 2027 algorithm removal rather than for a one-off client upgrade.",
+    "promotedInvestigationId": null
   }
 ]
 
