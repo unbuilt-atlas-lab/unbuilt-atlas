@@ -1881,6 +1881,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 covered banks and their reporting vendors; require three commitments to pay for recurring cross-system reconciliation or exception controls that the FFIEC software, Reporting Central validation and existing submission options do not already provide.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-eu-digital-fairness-release-gate",
+    "researchedAt": "2026-12-03T07:07:41+04:00",
+    "title": "Digital Fairness Act release gate for EU subscription apps",
+    "country": "European Union",
+    "industry": "Consumer protection compliance software",
+    "status": "discarded",
+    "summary": "A managed release gate would test subscription, cancellation, personalization, virtual-currency and engagement flows against the proposed EU Digital Fairness Act and preserve review evidence before product changes reach consumers.",
+    "rationale": "The consumer harm and likely product changes are material: the Commission proposal targets manipulative interface practices, addictive design, difficult cancellation, unfair personalization and opaque virtual-currency spending. The opportunity is discarded because the Digital Fairness Act is still a legislative proposal, not an adopted compliance regime. Its final duties, exemptions, technical details and application date can change during Parliament and Council negotiations, while existing EU consumer law and the Digital Services Act already address parts of the same conduct. Without a stable final rule or conformance specification, an independent release gate would sell speculative readiness and duplicate current legal and product review rather than control a defined recurring workflow.",
+    "evidence": [
+      {
+        "title": "Digital Fairness Act",
+        "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en",
+        "kind": "official"
+      },
+      {
+        "title": "Proposal for a Digital Fairness Act",
+        "url": "https://ec.europa.eu/info/law/better-regulation/api/download/090166e536be656f",
+        "kind": "official"
+      },
+      {
+        "title": "Questions and answers on the Consumer Package",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_26_2408/QANDA_26_2408_EN.pdf",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen after Parliament and Council adopt a final text and the Commission publishes stable implementation details; then audit 15 EU-facing subscription apps and require three commitments to pay for recurring release testing that existing legal and product review does not already provide.",
+    "promotedInvestigationId": null
   }
 ]
 
