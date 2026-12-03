@@ -1939,6 +1939,40 @@
     ],
     "nextStep": "Run synthetic access requests through 15 smaller provider organizations and their release-of-information vendors; continue only if three pay for a fixed-scope pilot that catches deadline, fee, format or handoff failures their current privacy and records workflows miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-worldwide-actions-log-secret-operations",
+    "researchedAt": "2026-12-03T10:08:52+04:00",
+    "title": "GitHub Actions log-secret response workspace",
+    "country": "Worldwide",
+    "industry": "Software supply-chain security",
+    "status": "qualified",
+    "summary": "A managed operations workspace would help GitHub Enterprise organizations enable workflow-log secret scanning, route exposed credentials to owners, coordinate rotation and revocation, inspect retained historical logs and preserve response evidence.",
+    "rationale": "The opportunity qualifies because GitHub Actions logs can expose credentials, and GitHub's workflow-log secret scanning currently detects supported patterns only after a run completes. Organization owners must opt in; scanning does not backfill earlier runs; and the public preview does not send notifications, leaving alerts to be found in the security view. GitHub also exposes secret-scanning alerts through REST APIs and permits workflow-log retrieval while logs remain available. The identifiable payer is the enterprise platform or security team responsible for repositories and CI credentials. The narrow wedge is organization-wide enablement, API polling, repository-owner routing, rotation and revocation tracking, retained-log review and masked-output regression evidence rather than another secret detector. A read-only alert and log audit can test demand cheaply, and no obvious legal or technical constraint prevents a customer-controlled, human-reviewed service that stores no credentials and performs no automatic revocation.",
+    "evidence": [
+      {
+        "title": "Secret scanning detects secrets in GitHub Actions workflow logs",
+        "url": "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/",
+        "kind": "official"
+      },
+      {
+        "title": "Secret scanning",
+        "url": "https://docs.github.com/en/enterprise-cloud@latest/code-security/concepts/secret-security/secret-scanning",
+        "kind": "official"
+      },
+      {
+        "title": "Secure use reference",
+        "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+        "kind": "official"
+      },
+      {
+        "title": "REST API endpoints for secret scanning",
+        "url": "https://docs.github.com/en/rest/secret-scanning/secret-scanning",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit workflow-log secret scanning, retained logs and response ownership across 15 GitHub Enterprise organizations; continue only if three pay for a fixed-scope pilot that finds unreviewed alerts, exposed historical credentials or response handoff gaps their current GitHub process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
