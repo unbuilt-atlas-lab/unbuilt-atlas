@@ -2147,6 +2147,35 @@
     ],
     "nextStep": "Build prior-year shadow reports for 15 EU employers with at least 150 workers; continue only if three pay for a fixed-scope pilot that finds payroll, worker-category, privacy or approval gaps their current HR and reporting process does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-uk-mtd-client-readiness",
+    "researchedAt": "2026-12-03T21:05:00+04:00",
+    "title": "MTD client-readiness operations for UK accountancy practices",
+    "country": "United Kingdom",
+    "industry": "Tax compliance operations software",
+    "status": "qualified",
+    "summary": "A portfolio workspace would help accountancy practices identify clients entering Making Tax Digital for Income Tax, track authorisation, software, role allocation and sign-up readiness, and manage exceptions before quarterly reporting starts.",
+    "rationale": "The opportunity qualifies because sole traders and landlords with qualifying income over £30,000 must use Making Tax Digital for Income Tax from 6 April 2027, keeping digital records, using compatible software and sending quarterly updates. HMRC's agent toolkit assigns practices concrete portfolio work: identify affected clients, confirm authorisation, help select software and complete sign-up. HMRC also says its consolidated agent client-list service is not expected until summer 2027, after the mandate expands, and warns that unsupported income sources can require explicit coordination between clients and multiple agents. The identifiable payer is the accountancy practice responsible for onboarding and servicing many affected clients. The narrow wedge is portfolio discovery, readiness evidence, role and exception control, and deadline operations rather than tax calculation or a replacement for HMRC and commercial filing software. A manual portfolio audit can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed workspace that stores minimal client data and leaves tax judgments and submissions with authorised professionals.",
+    "evidence": [
+      {
+        "title": "Sole traders and landlords earning more than £30,000 urged to act now",
+        "url": "https://www.gov.uk/government/news/sole-traders-and-landlords-earning-more-than-30000-urged-to-act-now",
+        "kind": "official"
+      },
+      {
+        "title": "Get ready for MTD: an agent toolkit - Preparing your clients",
+        "url": "https://www.gov.uk/guidance/get-ready-for-mtd-an-agent-toolkit/preparing-your-clients",
+        "kind": "official"
+      },
+      {
+        "title": "Issue 147 of Agent Update",
+        "url": "https://www.gov.uk/government/publications/agent-update-issue-147/issue-147-of-agent-update",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit MTD readiness across 100 clients at 15 UK accountancy practices; continue only if three practices pay for a fixed-scope pilot that finds authorisation, software, role-allocation or sign-up gaps their current practice-management process does not reliably expose.",
+    "promotedInvestigationId": null
   }
 ]
 
