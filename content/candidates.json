@@ -2060,6 +2060,35 @@
     ],
     "nextStep": "Run one-product mock FDA requests with 15 covered food businesses across producers, processors, distributors, retailers and restaurants; continue only if three pay for a fixed-scope pilot that finds missing lot-code, event or partner-handoff data their current systems do not reliably retrieve within 24 hours.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-eu-eudr-data-readiness",
+    "researchedAt": "2026-12-03T16:08:53+04:00",
+    "title": "EUDR data-readiness drills for EU importers",
+    "country": "European Union",
+    "industry": "Supply-chain compliance and trade software",
+    "status": "qualified",
+    "summary": "A managed readiness service would help importers and other upstream operators map covered products to suppliers and production plots, validate geolocation and shipment data, rehearse due-diligence statements in the EU acceptance system and remediate exceptions before customs filing.",
+    "rationale": "The opportunity qualifies because medium and large upstream operators must comply from 30 December 2026 and cannot place or export covered products without collecting required product, supplier, legality and production-plot information, assessing and mitigating risk, and obtaining a due-diligence-statement reference before the relevant customs declaration. The official Information System supports GeoJSON uploads, dashboards, an API and a separate acceptance environment, but operators remain responsible for data quality, annual due-diligence-system review and five-year evidence retention. The identifiable payer is the importer or other upstream operator responsible for market access. The narrow wedge is supplier-to-shipment data mapping, geolocation validation, acceptance-server rehearsal, exception remediation and evidence preservation rather than legal advice or a competing filing portal. A one-product, one-shipment drill can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service using redacted records and the official test environment.",
+    "evidence": [
+      {
+        "title": "EU Deforestation Regulation (EUDR)",
+        "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+        "kind": "official"
+      },
+      {
+        "title": "Understand due diligence under the EU Deforestation Regulation",
+        "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/understand-due-diligence_en",
+        "kind": "official"
+      },
+      {
+        "title": "The Information System of the EU Deforestation Regulation",
+        "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/information-system-deforestation-regulation_en",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run one-product, one-shipment readiness drills with 15 medium or large EU importers before 30 December 2026; continue only if three pay for a fixed-scope pilot that finds supplier-data, geolocation, risk-review or acceptance-system failures their current process does not reliably catch.",
+    "promotedInvestigationId": null
   }
 ]
 
