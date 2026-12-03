@@ -2244,6 +2244,35 @@
     ],
     "nextStep": "Replay a fixed set of dashboards, schedules, embeds, API calls and database connections before and after one staging upgrade for 15 Looker teams; continue only if three pay for a pilot that catches release regressions or produces evidence their current update process does not retain.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-bigquery-storage-v1-migration",
+    "researchedAt": "2026-12-04T02:05:00+04:00",
+    "title": "BigQuery Storage API v1beta1 migration service",
+    "country": "Worldwide",
+    "industry": "Cloud data infrastructure migration",
+    "status": "discarded",
+    "summary": "A managed service would inventory applications, connectors and analytics jobs using the BigQuery Storage API v1beta1 endpoint, coordinate upgrades and verify continued reads before the endpoint shuts down.",
+    "rationale": "The shutdown risk is real: Google will turn off BigQuery Storage API v1beta1 on 31 August 2027, after which calls fail with NOT_FOUND. The generic opportunity is discarded because Google describes v1 as backward-compatible with v1beta1 and prescribes a narrow remediation: update supported connectors or client libraries so they default to v1, or change direct gRPC code to the v1 endpoint. Google also recommends its maintained client libraries and publishes the version-specific Arrow compatibility detail. This is a finite endpoint and dependency upgrade with a small native migration path, not a durable recurring workflow with a credible independent software payer.",
+    "evidence": [
+      {
+        "title": "BigQuery release notes",
+        "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
+        "kind": "official"
+      },
+      {
+        "title": "BigQuery Storage API Client Libraries",
+        "url": "https://docs.cloud.google.com/bigquery/docs/reference/storage/libraries",
+        "kind": "official"
+      },
+      {
+        "title": "Use the BigQuery Storage Read API to read table data",
+        "url": "https://docs.cloud.google.com/bigquery/docs/reference/storage",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with heavily customized direct v1beta1 integrations; require three commitments to pay for recurring Storage API compatibility governance that remains useful after the endpoint and libraries are upgraded rather than for a one-off migration.",
+    "promotedInvestigationId": null
   }
 ]
 
