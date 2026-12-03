@@ -2118,6 +2118,35 @@
     ],
     "nextStep": "Audit direct Workspace API usage and replay representative Gmail, Calendar and Drive workflows for 15 external AI product teams; continue only if three pay for a fixed-scope pilot that finds migration, permission, quota or fallback failures their current integration tests miss.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-eu-pay-transparency-reporting-operations",
+    "researchedAt": "2026-12-03T20:12:27+04:00",
+    "title": "Pay-transparency reporting operations workspace for EU employers",
+    "country": "European Union",
+    "industry": "HR compliance and workforce analytics software",
+    "status": "qualified",
+    "summary": "A managed workspace would help EU employers reconcile payroll, variable compensation, leave and job-architecture data into worker categories, validate required gender-pay indicators and coordinate management and worker-representative review before reporting.",
+    "rationale": "The opportunity qualifies because employers with at least 250 workers must provide the Directive's gender-pay information by 7 June 2027 and annually thereafter, while employers with 150 to 249 workers report from the same date every three years. Management must confirm accuracy after consulting workers' representatives, and specified unexplained gaps can trigger a joint pay assessment and remediation workflow. The identifiable payer is the employer responsible for reporting and follow-up. A 2026 Commission-supported implementation review identifies recurring problems in worker categorisation, data quality, reporting design, privacy and adaptation of HR and payroll systems across Member States. EIGE's free toolkit helps with gender-neutral job evaluation, so the narrow wedge is not another calculator: it is cross-system data reconciliation, category versioning, approval evidence, exception handling and repeatable reporting operations across national implementations. A prior-year shadow report can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves legal judgments, worker consultation and final submission with the employer.",
+    "evidence": [
+      {
+        "title": "Directive (EU) 2023/970 on pay transparency",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0970",
+        "kind": "official"
+      },
+      {
+        "title": "EU Mutual Learning Programme in Gender Equality — Pay Transparency — Summary Report",
+        "url": "https://commission.europa.eu/document/download/f8735abd-1ca6-4709-9729-28f5991e3463_en?filename=The+EU+Mutual+Learning+Programme+in+Gender+Equality+%E2%80%93+Pay+Transparency+%E2%80%93+Summary+report.pdf",
+        "kind": "primary-research"
+      },
+      {
+        "title": "Delivering equal pay: a new tool for employers",
+        "url": "https://eige.europa.eu/newsroom/news/delivering-equal-pay-new-tool-employers?language_content_entity=en",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Build prior-year shadow reports for 15 EU employers with at least 150 workers; continue only if three pay for a fixed-scope pilot that finds payroll, worker-category, privacy or approval gaps their current HR and reporting process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
