@@ -2176,6 +2176,40 @@
     ],
     "nextStep": "Audit MTD readiness across 100 clients at 15 UK accountancy practices; continue only if three practices pay for a fixed-scope pilot that finds authorisation, software, role-allocation or sign-up gaps their current practice-management process does not reliably expose.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-03-us-fedramp-certification-data-ops",
+    "researchedAt": "2026-12-03T23:09:18+04:00",
+    "title": "FedRAMP certification-data operations for cloud providers",
+    "country": "United States",
+    "industry": "Government cloud compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help cloud service providers convert certification evidence into schema-valid FedRAMP JSON, publish synchronized human-readable trust-center content, preserve package history and control recurring report deadlines.",
+    "rationale": "The opportunity qualifies because cloud providers seeking or maintaining FedRAMP certification are responsible for adopting changing rules, running ongoing certification activities and supplying accurate certification materials. The 2026 rules require machine-readable JSON that validates against FedRAMP schemas, while certification-data-sharing rules require up-to-date human-readable and JSON information suitable for automated use by FedRAMP and agency GRC tools. Rev5 adoption dates run across 2027 and into 2028, with corrective action or certification loss possible when rules are not adopted. The identifiable payer is the cloud service provider selling to federal agencies. The narrow wedge is evidence-to-schema mapping, trust-center synchronization, package-history preservation, deadline control and pre-publication validation rather than generic GRC or certification consulting. A manual conversion and validation sprint can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves evidence ownership, attestations and certification decisions with the provider, assessor and government.",
+    "evidence": [
+      {
+        "title": "Cloud Service Provider Responsibilities",
+        "url": "https://www.fedramp.gov/2026/responsibilities/providers/",
+        "kind": "official"
+      },
+      {
+        "title": "FedRAMP Certification",
+        "url": "https://www.fedramp.gov/2026/providers/rev5/rules/fedramp-certification/",
+        "kind": "official"
+      },
+      {
+        "title": "Rev5 Deadlines",
+        "url": "https://www.fedramp.gov/2026/providers/updating/deadlines/rev5/",
+        "kind": "official"
+      },
+      {
+        "title": "Certification Data Sharing",
+        "url": "https://www.fedramp.gov/2026/reference/certification-data-sharing/",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Convert and validate one certification-data package for 15 smaller FedRAMP cloud providers; continue only if three pay for a fixed-scope pilot that finds schema, trust-center, package-history or recurring-report gaps their current compliance process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
