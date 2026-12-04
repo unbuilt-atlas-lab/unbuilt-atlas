@@ -2336,6 +2336,35 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with unusually complex DevOps Guru estates; require three commitments to pay for recurring observability-coverage governance that remains useful after the transition rather than for one-time alarm, API and infrastructure-as-code conversion.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-eu-dora-register-data-quality",
+    "researchedAt": "2026-12-04T07:08:43+04:00",
+    "title": "DORA register data-quality workspace for EU financial entities",
+    "country": "European Union",
+    "industry": "Financial operational resilience and third-party risk software",
+    "status": "qualified",
+    "summary": "A managed workspace would help financial entities reconcile contracts, ICT services, business functions, providers and critical subcontractors into the DORA register of information, validate reporting files and preserve correction evidence.",
+    "rationale": "The opportunity qualifies because DORA requires in-scope financial entities to maintain comprehensive ICT third-party registers at entity, sub-consolidated and consolidated levels. The implementing standard requires prescribed templates, direct-provider and critical-subcontractor data, regular review, prompt correction and accuracy, completeness, consistency, integrity, uniformity and validity. The ESAs' dry run exposed a material data-quality problem: only 6.5% of almost 1,000 analysed registers passed all 116 checks. The identifiable payer is the financial entity or group responsible for operational resilience and regulatory reporting. The narrow wedge is contract and vendor-data reconciliation, identifier and function mapping, reporting-package validation, exception ownership and correction evidence rather than generic third-party risk management. A fixed-scope validation sprint can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves regulatory judgments and submission approval with the financial entity.",
+    "evidence": [
+      {
+        "title": "Commission Implementing Regulation (EU) 2024/2956",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng",
+        "kind": "official"
+      },
+      {
+        "title": "Preparations for reporting of DORA registers of information",
+        "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application",
+        "kind": "official"
+      },
+      {
+        "title": "ESAs DORA register dry run results",
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/esas-dry-run-exercise-shows-goal-reporting-registers-information-under-digital-operational",
+        "kind": "primary-research"
+      }
+    ],
+    "nextStep": "Reconcile one existing register and run the official validation checks for 15 smaller EU financial entities; continue only if three pay for a fixed-scope pilot that finds contract, identifier, function, subcontractor or reporting-package errors their current process does not reliably catch.",
+    "promotedInvestigationId": null
   }
 ]
 
