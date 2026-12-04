@@ -2578,5 +2578,34 @@
     ],
     "nextStep": "Reopen only after auditing 15 organizations with substantial ARM32 build or test estates; require three commitments to pay for recurring cross-architecture release governance that remains useful after unsupported Actions jobs and runners are migrated rather than for a one-off conversion.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-eu-cra-github-release-evidence",
+    "researchedAt": "2026-12-04T20:09:41+04:00",
+    "title": "CRA release-evidence archive for GitHub software makers",
+    "country": "European Union",
+    "industry": "Software compliance and CI evidence management",
+    "status": "qualified",
+    "summary": "A managed archive would help commercial software manufacturers preserve release-specific GitHub checks, workflow results, logs, artifacts and attestations as reviewable evidence for Cyber Resilience Act technical documentation.",
+    "rationale": "The opportunity qualifies because the Cyber Resilience Act requires manufacturers to document their cybersecurity risk assessment and the measures used to meet essential requirements, keep that technical documentation available to market-surveillance authorities and apply the regime fully from 11 December 2027. GitHub now deletes checks, workflow runs, commit statuses, artifacts and logs after a configurable period capped at 90 days for public repositories and 400 days for private repositories. GitHub supports downloading attestation bundles and trusted roots for offline verification, so the evidence can be preserved outside the platform. The identifiable payer is an EU-facing commercial software manufacturer responsible for product documentation. The narrow wedge is release-level capture, digest linkage, retention validation, offline-verification rehearsal and evidence retrieval rather than legal advice or another CI system. A read-only archive of recent releases can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product using customer-controlled storage and repository access.",
+    "evidence": [
+      {
+        "title": "The Cyber Resilience Act - Summary of the legislative text",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+        "kind": "official"
+      },
+      {
+        "title": "Managing GitHub Actions settings for a repository",
+        "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository",
+        "kind": "official"
+      },
+      {
+        "title": "Verifying attestations offline",
+        "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/verify-attestations-offline",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Archive and re-verify evidence for three recent releases across 15 EU-facing software manufacturers; continue only if three pay for a fixed-scope pilot that recovers missing release provenance or reduces evidence-retrieval work their current compliance and CI processes do not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
