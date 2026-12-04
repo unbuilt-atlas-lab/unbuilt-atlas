@@ -2520,6 +2520,34 @@
     ],
     "nextStep": "Audit appliance inventories and the last 12 months of service records across 15 multi-site cold-chain operators; continue only if three pay for a fixed-scope pilot that finds missing leak calculations, repair deadlines, verification tests or automatic-leak-detection records their current contractor and facilities systems do not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-uk-mis-exit-data-rehearsal",
+    "researchedAt": "2026-12-04T16:07:53+04:00",
+    "title": "MIS exit-data rehearsal for English academy trusts",
+    "country": "United Kingdom",
+    "industry": "Education technology procurement and data migration",
+    "status": "qualified",
+    "summary": "A managed rehearsal would help English academy trusts inventory MIS data and integrations, exercise migration-ready exports and reconcile records across contracted modules before procuring or switching systems through the new DfE framework.",
+    "rationale": "The opportunity qualifies because academy trusts must use the Department for Education's MIS framework for new provision once it launches on 1 September 2027, and the official guidance tells trusts to allow time for safe data migration. The Core Principles require bulk, migration-ready machine-readable data, supplier cooperation with nominated third parties and defined migration responsibilities, while DfE also permits schools and trusts to buy independent MIS support outside the framework. The identifiable payer is the academy trust responsible for procurement and operational continuity. The narrow wedge is a pre-procurement exit rehearsal that maps modules and integrations, tests exports, reconciles critical records and preserves exception evidence rather than replacing the MIS supplier or DfE procurement service. A read-only rehearsal can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service operating under the trust's data-protection controls.",
+    "evidence": [
+      {
+        "title": "About the Management Information Systems framework",
+        "url": "https://get-help-buying-for-schools.education.gov.uk/about-mis-framework",
+        "kind": "official"
+      },
+      {
+        "title": "Choosing a new management information system (MIS) - here's what you need to know before you buy",
+        "url": "https://buyingforschools.blog.gov.uk/2026/11/23/choosing-a-new-management-information-system-mis-heres-what-you-need-to-know-before-you-buy/",
+        "kind": "official"
+      },
+      {
+        "title": "Core Principles for school MIS procurement",
+        "url": "https://get-help-buying-for-schools.education.gov.uk/mis-core-principles",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Run read-only exit rehearsals with 15 academy trusts, mapping contracted modules and integrations and reconciling one migration-ready export; continue only if three pay for a fixed-scope pilot that finds missing, unusable or unreconciled data their current supplier process does not expose.",
+    "promotedInvestigationId": null
   }
 ]
-
