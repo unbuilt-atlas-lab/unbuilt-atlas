@@ -2365,6 +2365,35 @@
     ],
     "nextStep": "Reconcile one existing register and run the official validation checks for 15 smaller EU financial entities; continue only if three pay for a fixed-scope pilot that finds contract, identifier, function, subcontractor or reporting-package errors their current process does not reliably catch.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-eu-ppwr-conformity-evidence",
+    "researchedAt": "2026-12-04T08:08:54+04:00",
+    "title": "PPWR packaging-conformity evidence workspace for EU brands",
+    "country": "European Union",
+    "industry": "Packaging compliance and product-data software",
+    "status": "qualified",
+    "summary": "A managed workspace would help smaller brands, packaging manufacturers and importers map packaging SKUs to supplier evidence, technical documentation and EU declarations of conformity, then control updates as materials, designs and suppliers change.",
+    "rationale": "The opportunity qualifies because the Packaging and Packaging Waste Regulation has applied since 12 August 2026 and requires packaging manufacturers to perform conformity assessment, prepare technical documentation, issue an EU declaration of conformity and retain records for five years. Importers and distributors have verification duties, while the Commission's transitional guidance and small-business factsheet confirm that the rules affect businesses placing packaging or packaged products on the EU market. The identifiable payer is the brand, packaging manufacturer or importer responsible for product access to that market. The narrow wedge is SKU-level supplier-evidence intake, requirement mapping, declaration generation, change review and document retention rather than packaging design, laboratory testing or legal advice. A fixed-scope technical-file audit can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves conformity judgments and declaration approval with the responsible business.",
+    "evidence": [
+      {
+        "title": "Regulation (EU) 2025/40 on packaging and packaging waste",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+        "kind": "official"
+      },
+      {
+        "title": "Commission guidance for Regulation (EU) 2025/40",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XC03084",
+        "kind": "official"
+      },
+      {
+        "title": "PPWR and small businesses: what do I need to know?",
+        "url": "https://environment.ec.europa.eu/document/download/8858b72f-abc3-4020-bbbf-08867bfb5141_en?filename=ppwr-factsheet-2-v8.pdf",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit technical files for 10 packaging SKUs across 15 smaller EU-facing brands, packaging manufacturers or importers; continue only if three pay for a fixed-scope pilot that finds missing supplier evidence, declarations or change controls their current process does not reliably manage.",
+    "promotedInvestigationId": null
   }
 ]
 
