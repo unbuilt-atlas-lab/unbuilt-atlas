@@ -2302,6 +2302,40 @@
     ],
     "nextStep": "Audit AMB dependencies and replay representative RPC or indexed-query fixtures for 15 existing customers; continue only if three pay for a fixed-scope pilot that finds parity, authentication, network, latency or cutover risks their current migration process does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-devops-guru-transition",
+    "researchedAt": "2026-12-04T05:05:00+04:00",
+    "title": "DevOps Guru transition workspace for AWS operations teams",
+    "country": "Worldwide",
+    "industry": "Cloud observability migration and operations",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory Amazon DevOps Guru coverage, insights, infrastructure-as-code resources and API integrations, then coordinate replacement alarms, investigations and data export before service shutdown.",
+    "rationale": "The transition need is real: Amazon DevOps Guru ends on 30 September 2027, after which its console, APIs, resource types and stored insights become unavailable. The generic opportunity is discarded because AWS already provides the decisive migration workflow and first-party replacements. Its transition guide maps metric, log and database detection to CloudWatch, investigation to AWS Ops Agent, infrastructure-as-code and API changes, data export, staged account-by-account cutover and side-by-side validation; the underlying workloads do not move and face no downtime. CloudWatch exposes configurable anomaly alarms and feedback for false or missed detections, while Ops Agent supplies ongoing investigation and topology features. This leaves occasional one-time implementation help for complex estates, not a durable independent workspace or recurring software payer after the monitoring configuration is converted.",
+    "evidence": [
+      {
+        "title": "Amazon DevOps Guru end of support",
+        "url": "https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-end-of-support.html",
+        "kind": "official"
+      },
+      {
+        "title": "Transitioning from Amazon DevOps Guru to Amazon CloudWatch and Amazon DevOps Agent",
+        "url": "https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-transition.html",
+        "kind": "official"
+      },
+      {
+        "title": "Create a CloudWatch alarm based on anomaly detection",
+        "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Create_Anomaly_Detection_Alarm.html",
+        "kind": "official"
+      },
+      {
+        "title": "About AWS Ops Agent",
+        "url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent.html",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with unusually complex DevOps Guru estates; require three commitments to pay for recurring observability-coverage governance that remains useful after the transition rather than for one-time alarm, API and infrastructure-as-code conversion.",
+    "promotedInvestigationId": null
   }
 ]
 
