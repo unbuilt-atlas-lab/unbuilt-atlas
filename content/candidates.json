@@ -2428,6 +2428,40 @@
     ],
     "nextStep": "Audit retention-message catalogs, localization, offer rules, endpoint fallbacks and analytics for 15 subscription apps; continue only if three publishers pay for a fixed-scope pilot that finds operational gaps or improves a measurable save outcome their current App Store process does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-res-lifecycle-support",
+    "researchedAt": "2026-12-04T11:05:00+04:00",
+    "title": "Managed lifecycle support for AWS Research and Engineering Studio",
+    "country": "Worldwide",
+    "industry": "Cloud research-computing operations and security",
+    "status": "qualified",
+    "summary": "A managed service would help existing AWS Research and Engineering Studio customers maintain secure deployments, patch infrastructure and VDI hosts, regression-test changes and plan or execute migration after AWS support ends.",
+    "rationale": "The opportunity qualifies because AWS has stopped developing Research and Engineering Studio, will support the final 2026.09 release only through 30 September 2027 and explicitly says customers or partners must take over maintenance and critical-issue fixes afterward. The operational burden is material: customers already own infrastructure and VDI patching, major upgrades require a new installation plus snapshot migration and verification, and recent releases fixed privilege escalation, remote-code-execution, arbitrary file deletion, impersonation and authorization flaws. The identifiable payer is an existing research, engineering or HPC organization that depends on its RES portal and virtual desktops. The narrow wedge is managed security backports, host and dependency patching, controlled change testing, migration rehearsal and support evidence rather than another desktop platform. A read-only deployment and version audit plus one isolated patch or migration rehearsal can test demand cheaply, and no obvious legal or technical constraint prevents a customer-controlled, human-reviewed service.",
+    "evidence": [
+      {
+        "title": "Research and Engineering Studio end of support",
+        "url": "https://docs.aws.amazon.com/res/latest/ug/res-end-of-support.html",
+        "kind": "official"
+      },
+      {
+        "title": "Research and Engineering Studio support policy",
+        "url": "https://docs.aws.amazon.com/res/latest/ug/support-policy.html",
+        "kind": "official"
+      },
+      {
+        "title": "Update the product",
+        "url": "https://docs.aws.amazon.com/res/latest/ug/update-the-product.html",
+        "kind": "official"
+      },
+      {
+        "title": "Document history for Research and Engineering Studio",
+        "url": "https://docs.aws.amazon.com/res/latest/ug/revisions.html",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit versions, customizations, patch ownership and migration options for 15 existing RES customers; continue only if three pay for a fixed-scope pilot that closes a security, upgrade or transition gap their current AWS and internal support process does not reliably cover.",
+    "promotedInvestigationId": null
   }
 ]
 
