@@ -2665,5 +2665,34 @@
     ],
     "nextStep": "Reconcile synthetic transaction and transfer-in ledgers with 15 US digital asset brokers; continue only if three pay for a fixed-scope pilot that finds basis, covered-status or statement-output errors their current reporting process does not reliably catch.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-05-eu-aml-risk-assessment-operations",
+    "researchedAt": "2026-12-05T00:08:12+04:00",
+    "title": "AML business-wide risk-assessment operations for EU professional firms",
+    "country": "European Union",
+    "industry": "Anti-money-laundering compliance software",
+    "status": "qualified",
+    "summary": "A managed workspace would help accountancy, tax-advisory, trust-and-company-service and similar EU professional firms inventory money-laundering risks, document controls and residual exposure, route management approval and keep the business-wide assessment current as services, clients and geographies change.",
+    "rationale": "The opportunity qualifies because the EU Anti-Money Laundering Regulation applies from 10 July 2027 and requires obliged entities to identify and assess business-wide money-laundering and terrorist-financing risks, document the assessment, keep it current and obtain management-body approval. AMLA's final harmonised guidelines require structured coverage of the operating profile, inherent risks, controls and residual risk, with review at least annually and after specified internal or external changes; they apply from 9 December 2028. The identifiable payer is the professional firm responsible for its own assessment even when outside assistance is used. The narrow wedge is source-linked risk inventory, control evidence, change-trigger monitoring, versioning and approval records rather than legal advice or generic policy templates. A fixed-scope rebuild of one current assessment can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves risk judgments and approval with the firm.",
+    "evidence": [
+      {
+        "title": "AMLA publishes guidelines for assessing and monitoring money laundering risks",
+        "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+        "kind": "official"
+      },
+      {
+        "title": "AMLA final guidelines on the business-wide risk assessment",
+        "url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en?filename=Final%20Report%20-%20Guidelines%20under%2010%284%29%20AMLR.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Regulation (EU) 2024/1624 on anti-money laundering",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024R1624",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Rebuild one current business-wide risk assessment for 15 smaller EU professional firms; continue only if three pay for a fixed-scope pilot that finds missing risk factors, stale controls, untracked change triggers or approval gaps their current process does not reliably manage.",
+    "promotedInvestigationId": null
   }
 ]
