@@ -2607,5 +2607,34 @@
     ],
     "nextStep": "Archive and re-verify evidence for three recent releases across 15 EU-facing software manufacturers; continue only if three pay for a fixed-scope pilot that recovers missing release provenance or reduces evidence-retrieval work their current compliance and CI processes do not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-cloud-directory-migration",
+    "researchedAt": "2026-12-04T21:08:14+04:00",
+    "title": "Cloud Directory migration regression service",
+    "country": "Worldwide",
+    "industry": "Cloud database migration and reliability testing",
+    "status": "qualified",
+    "summary": "A managed migration and regression service would help Amazon Cloud Directory customers inventory schemas, facets, links, indexes and application queries, map them to DynamoDB or Neptune, replay representative behavior and control cutover before service shutdown.",
+    "rationale": "The opportunity qualifies because Amazon Cloud Directory ends on 24 July 2027, when directories and APIs become inaccessible, and AWS tells customers to migrate either to DynamoDB or Neptune. The source model is not a simple table: Cloud Directory supports multiple hierarchies per object, typed schemas and facets, policy and index objects, and typed or untyped relationships between arbitrary objects. That creates a material target-selection and semantic-parity problem across applications, authorization structures and queries rather than a routine endpoint update. The identifiable payer is the existing Cloud Directory customer responsible for application continuity. The narrow wedge is usage discovery, model translation, fixture-based differential replay, completeness checks, staged cutover and rollback evidence rather than database hosting or a generic migration tracker. A read-only schema and API audit plus replay of representative queries against a small replacement model can test demand cheaply, and no obvious legal or technical constraint prevents a customer-controlled, human-reviewed service.",
+    "evidence": [
+      {
+        "title": "Amazon Cloud Directory availability change",
+        "url": "https://docs.aws.amazon.com/clouddirectory/latest/developerguide/cloud-directory-availability-change.html",
+        "kind": "official"
+      },
+      {
+        "title": "What Is Amazon Cloud Directory?",
+        "url": "https://docs.aws.amazon.com/clouddirectory/latest/developerguide/",
+        "kind": "official"
+      },
+      {
+        "title": "Links - Amazon Cloud Directory",
+        "url": "https://docs.aws.amazon.com/clouddirectory/latest/developerguide/directory_objects_links.html",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit schemas, links, indexes and representative API calls for 15 existing Cloud Directory customers; continue only if three pay for a fixed-scope pilot that finds target-model, semantic-parity or cutover risks their current migration plan does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
