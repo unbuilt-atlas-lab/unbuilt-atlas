@@ -2491,6 +2491,35 @@
     ],
     "nextStep": "Audit supplier evidence and customs-entry data for 50 recent shipment lines across 15 UK steel importers; continue only if three pay for a fixed-scope pilot that finds missing heat numbers, country mismatches or declaration-ready data gaps their current broker and ERP process does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-us-refrigerant-leak-evidence",
+    "researchedAt": "2026-12-04T15:14:43+04:00",
+    "title": "Refrigerant leak-evidence workspace for US cold-chain operators",
+    "country": "United States",
+    "industry": "Environmental compliance and refrigeration operations software",
+    "status": "qualified",
+    "summary": "A managed workspace would help grocery, cold-storage, food-processing and refrigerated-transport operators inventory covered appliances, reconcile contractor service records, calculate leak rates, control repair deadlines and retain automatic-leak-detection evidence across sites.",
+    "rationale": "The opportunity qualifies because federal leak-repair rules have applied since 1 January 2026 to covered refrigerant-containing appliances with charges of at least 15 pounds. Owners and operators must calculate leak rates when refrigerant is added, meet repair and verification deadlines, perform recurring inspections when thresholds are exceeded and retain detailed appliance, service and test records. Commercial and industrial refrigeration appliances with charges of at least 1,500 pounds that were installed from 2017 through 2025 must also use automatic leak detection by 1 January 2027, with annual calibration, alert response and recordkeeping. The identifiable payer is the multi-site cold-chain operator responsible for compliance even when outside technicians perform the work. The narrow wedge is appliance inventory, contractor-document intake, leak-rate and deadline control, calibration and alert evidence, and exception review rather than sensor hardware, refrigeration service or legal advice. A retrospective service-record audit can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed workflow that leaves repair work and regulatory decisions with qualified staff.",
+    "evidence": [
+      {
+        "title": "40 CFR 84.106 - Leak repair",
+        "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-84/subpart-C/section-84.106",
+        "kind": "official"
+      },
+      {
+        "title": "40 CFR 84.108 - Automatic leak detection systems",
+        "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-84/subpart-C/section-84.108",
+        "kind": "official"
+      },
+      {
+        "title": "Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-11/html/2024-21967.htm",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit appliance inventories and the last 12 months of service records across 15 multi-site cold-chain operators; continue only if three pay for a fixed-scope pilot that finds missing leak calculations, repair deadlines, verification tests or automatic-leak-detection records their current contractor and facilities systems do not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
