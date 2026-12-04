@@ -2636,5 +2636,34 @@
     ],
     "nextStep": "Audit schemas, links, indexes and representative API calls for 15 existing Cloud Directory customers; continue only if three pay for a fixed-scope pilot that finds target-model, semantic-parity or cutover risks their current migration plan does not reliably control.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-us-1099da-basis-reconciliation",
+    "researchedAt": "2026-12-04T23:07:28+04:00",
+    "title": "1099-DA basis reconciliation workspace for US digital asset brokers",
+    "country": "United States",
+    "industry": "Cryptoasset tax reporting software",
+    "status": "qualified",
+    "summary": "A pre-filing reconciliation workspace would help US digital asset brokers classify covered transactions, allocate tax lots, identify missing transfer-in basis and validate Form 1099-DA records before furnishing statements and filing returns.",
+    "rationale": "The opportunity qualifies because US digital asset brokers must report adjusted basis and long- or short-term character for certain transactions from 1 January 2026, while furnishing and filing Form 1099-DA for reportable sales. The IRS identifies custodial trading platforms, certain hosted-wallet providers, kiosks and some payment processors as affected brokers, creating an identifiable operational payer. The workflow has a material data seam: assets received from unhosted wallets may arrive without original acquisition dates or prices, and the reporting rules distinguish covered from noncovered transactions and require customer basis-allocation methods. The narrow wedge is pre-filing reconciliation across transaction ledgers, tax-lot elections, transfer history, covered-status logic and statement output rather than tax advice, custody or a competing exchange. A synthetic-ledger review can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed product that leaves tax positions and filing approval with the broker and its advisers.",
+    "evidence": [
+      {
+        "title": "Final regulations and related IRS guidance for reporting by brokers on sales and exchanges of digital assets",
+        "url": "https://www.irs.gov/newsroom/final-regulations-and-related-irs-guidance-for-reporting-by-brokers-on-sales-and-exchanges-of-digital-assets",
+        "kind": "official"
+      },
+      {
+        "title": "Instructions for Form 1099-DA (2026)",
+        "url": "https://www.irs.gov/instructions/i1099da",
+        "kind": "official"
+      },
+      {
+        "title": "Frequently asked questions about broker reporting",
+        "url": "https://www.irs.gov/filing/frequently-asked-questions-about-broker-reporting",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reconcile synthetic transaction and transfer-in ledgers with 15 US digital asset brokers; continue only if three pay for a fixed-scope pilot that finds basis, covered-status or statement-output errors their current reporting process does not reliably catch.",
+    "promotedInvestigationId": null
   }
 ]
