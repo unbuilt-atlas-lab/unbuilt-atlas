@@ -2462,6 +2462,35 @@
     ],
     "nextStep": "Audit versions, customizations, patch ownership and migration options for 15 existing RES customers; continue only if three pay for a fixed-scope pilot that closes a security, upgrade or transition gap their current AWS and internal support process does not reliably cover.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-uk-steel-melt-pour-evidence",
+    "researchedAt": "2026-12-04T13:07:24+04:00",
+    "title": "Steel melt-and-pour evidence workspace for UK importers",
+    "country": "United Kingdom",
+    "industry": "Steel trade compliance and customs software",
+    "status": "qualified",
+    "summary": "A managed workspace would help UK steel importers collect mill and supplier evidence, reconcile melt-and-pour countries and heat numbers to shipment lines, prepare customs-declaration data and preserve audit records.",
+    "rationale": "The opportunity qualifies because importers of specified steel products into Great Britain must report the country of melt and pour from 26 February 2027, retain supporting documents for four years and update procedures as the covered commodity-code list changes. Importers remain responsible for declaration accuracy when using customs agents, and incorrect declarations can trigger recovery, penalties, seizures or prosecution. The identifiable payer is the steel importer responsible for the customs entry. The narrow wedge is supplier-document intake, heat-number and shipment-line reconciliation, declaration-field validation, exception review and evidence retention rather than customs filing or legal advice. A manual audit of recent imports can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service that leaves classification and submission approval with the importer and its customs agent.",
+    "evidence": [
+      {
+        "title": "Reporting the country of melt and pour for certain steel imports",
+        "url": "https://www.gov.uk/government/publications/reporting-the-country-of-melt-and-pour-for-certain-steel-imports/reporting-the-country-of-melt-and-pour-for-certain-steel-imports",
+        "kind": "official"
+      },
+      {
+        "title": "UK steel trade measure from 1 July 2026",
+        "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
+        "kind": "official"
+      },
+      {
+        "title": "Due diligence when making customs declarations",
+        "url": "https://www.gov.uk/guidance/due-diligence-when-making-customs-declarations",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit supplier evidence and customs-entry data for 50 recent shipment lines across 15 UK steel importers; continue only if three pay for a fixed-scope pilot that finds missing heat numbers, country mismatches or declaration-ready data gaps their current broker and ERP process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
