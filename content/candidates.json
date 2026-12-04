@@ -2549,5 +2549,34 @@
     ],
     "nextStep": "Run read-only exit rehearsals with 15 academy trusts, mapping contracted modules and integrations and reconciling one migration-ready export; continue only if three pay for a fixed-scope pilot that finds missing, unusable or unreconciled data their current supplier process does not expose.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-github-arm32-actions-retirement",
+    "researchedAt": "2026-12-04T18:09:07+04:00",
+    "title": "GitHub Actions ARM32 migration workspace",
+    "country": "Worldwide",
+    "industry": "Developer infrastructure and CI migration",
+    "status": "discarded",
+    "summary": "A managed workspace would inventory GitHub Actions workflows and self-hosted runners that depend on ARM32 execution, classify replacements and track migration before GitHub ends architecture support.",
+    "rationale": "The compatibility deadline is real: GitHub ends ARM32 job execution on hosted Linux and Windows runners on 8 December 2026, and its Node 24 transition means ARM32 self-hosted runners are also unsupported. The generic opportunity is discarded because the affected condition is narrow, imminent and finite. GitHub's supported hosted-image inventory is limited to x64 and Arm64, so teams must replace obsolete ARM32 execution with cross-compilation, emulation, Arm64 or another CI environment rather than adopt a continuing GitHub-native workflow. This supports occasional migration engineering for embedded or legacy estates, not a durable independent workspace or recurring software payer after affected jobs and runners are converted.",
+    "evidence": [
+      {
+        "title": "Actions for ARM32 Linux & Windows retirement",
+        "url": "https://blog.github.com/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement/",
+        "kind": "official"
+      },
+      {
+        "title": "Node 20 is no longer available in GitHub Actions",
+        "url": "https://blog.github.com/changelog/2026-09-23-node-20-is-no-longer-available-in-github-actions/",
+        "kind": "official"
+      },
+      {
+        "title": "GitHub Actions runner images",
+        "url": "https://github.com/actions/runner-images",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Reopen only after auditing 15 organizations with substantial ARM32 build or test estates; require three commitments to pay for recurring cross-architecture release governance that remains useful after unsupported Actions jobs and runners are migrated rather than for a one-off conversion.",
+    "promotedInvestigationId": null
   }
 ]
