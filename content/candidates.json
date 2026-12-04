@@ -2394,6 +2394,40 @@
     ],
     "nextStep": "Audit technical files for 10 packaging SKUs across 15 smaller EU-facing brands, packaging manufacturers or importers; continue only if three pay for a fixed-scope pilot that finds missing supplier evidence, declarations or change controls their current process does not reliably manage.",
     "promotedInvestigationId": null
+  },
+  {
+    "id": "2026-12-04-worldwide-apple-retention-messaging-ops",
+    "researchedAt": "2026-12-04T10:05:00+04:00",
+    "title": "Apple retention-messaging operations for subscription apps",
+    "country": "Worldwide",
+    "industry": "App subscription monetization software",
+    "status": "qualified",
+    "summary": "A managed workspace would help subscription app publishers coordinate retention-message content, localization, offers, eligibility, review status, real-time endpoint testing and outcome analysis across Apple platforms.",
+    "rationale": "The opportunity qualifies because Apple now lets auto-renewable subscription publishers place text, images, plan switches and promotional offers inside the cancellation flow. Basic messages can be configured in App Store Connect, while the request-access server API can choose a preconfigured message in real time from subscription and locale data and requires sandbox setup, fallbacks and a production performance test. Apple also provides daily analytics covering views, cancellations, saves, message types, offers, devices and territories. The identifiable payer is the subscription app publisher responsible for churn and offer operations. The narrow wedge is approved-content and locale inventory, offer and eligibility mapping, endpoint and fallback regression, review-state control and experiment reporting rather than another billing system. A manual message-catalog and analytics audit can test demand cheaply, and no obvious legal or technical constraint prevents a human-reviewed service that leaves pricing, content and release approval with the publisher.",
+    "evidence": [
+      {
+        "title": "Now available: Retention messages for subscriptions",
+        "url": "https://developer.apple.com/news/?id=fk9ps3gv",
+        "kind": "official"
+      },
+      {
+        "title": "Retention Messaging API",
+        "url": "https://developer.apple.com/documentation/retentionmessaging",
+        "kind": "official"
+      },
+      {
+        "title": "App Store Retention Messaging analytics report",
+        "url": "https://developer.apple.com/documentation/analytics-reports/app-store-retention-messaging",
+        "kind": "official"
+      },
+      {
+        "title": "Retention message statuses",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/in-app-purchases-and-subscriptions/retention-message-statuses",
+        "kind": "official"
+      }
+    ],
+    "nextStep": "Audit retention-message catalogs, localization, offer rules, endpoint fallbacks and analytics for 15 subscription apps; continue only if three publishers pay for a fixed-scope pilot that finds operational gaps or improves a measurable save outcome their current App Store process does not reliably control.",
+    "promotedInvestigationId": null
   }
 ]
 
